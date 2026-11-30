@@ -88,17 +88,6 @@
     "bestSeller": true
   },
   {
-    "id": "4405",
-    "name": "Pano de Microfibra Confort Plus 35x35cm",
-    "reference": "14953",
-    "description": "O Pano de Microfibra Confort Plus 35x35cm é a escolha ideal para quem busca limpeza eficiente com toque macio e alto desempenho.<br> Desenvolvido com microfibra de qualidade superior, ele garante excelente absorção, remoção de sujeiras e acabamento impecável, sem riscar e sem soltar fiapos.<br><br><br>Indicado para uso doméstico e profissional, é perfeito para limpar móveis, eletrodomésticos, vidros, espelhos, inox, bancadas e superfícies delicadas, proporcionando praticidade e conforto durante o uso.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pano-de-microfibra-confort-plus-35x35cm-14953/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172013/Pano-de-Microfibra-Confort-Plus-35x35cm.png?v=639035661628370000",
-    "imageAlt": "Pano-de-Microfibra-Confort-Plus-35x35cm",
-    "bestSeller": true
-  },
-  {
     "id": "4125",
     "name": "Espátula Plástica 3\"",
     "reference": "14150",
@@ -272,7 +261,7 @@
     "link": "https://www.lojakian.com.br/luminaria-led-linear-bkl-quadrada-sobrepor-branca-t5-60cm-9w-3-000k-branca-quente-bivolt-kian-28361/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172231/Luminaria-Led-Linear-BKL-Quadrada-Sobrepor-Branca-T5-60cm-9W-3-000K-Branca-Quente-Bivolt-Kian.png?v=639059762231300000",
     "imageAlt": "Luminaria-Led-Linear-BKL-Quadrada-Sobrepor-Branca-T5-60cm-9W-3-000K-Branca-Quente-Bivolt-Kian",
-    "bestSeller": false
+    "bestSeller": true
   },
   {
     "id": "4445",
@@ -305,6 +294,17 @@
     "link": "https://www.lojakian.com.br/pano-microfibra-uso-geral-35x35cm-c--3-14949/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172016/Pano-Microfibra-Uso-Geral-35X35cm-c--3.png?v=639035666972370000",
     "imageAlt": "Pano-Microfibra-Uso-Geral-35X35cm-c--3",
+    "bestSeller": false
+  },
+  {
+    "id": "4405",
+    "name": "Pano de Microfibra Confort Plus 35x35cm",
+    "reference": "14953",
+    "description": "O Pano de Microfibra Confort Plus 35x35cm é a escolha ideal para quem busca limpeza eficiente com toque macio e alto desempenho.<br> Desenvolvido com microfibra de qualidade superior, ele garante excelente absorção, remoção de sujeiras e acabamento impecável, sem riscar e sem soltar fiapos.<br><br><br>Indicado para uso doméstico e profissional, é perfeito para limpar móveis, eletrodomésticos, vidros, espelhos, inox, bancadas e superfícies delicadas, proporcionando praticidade e conforto durante o uso.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pano-de-microfibra-confort-plus-35x35cm-14953/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172013/Pano-de-Microfibra-Confort-Plus-35x35cm.png?v=639035661628370000",
+    "imageAlt": "Pano-de-Microfibra-Confort-Plus-35x35cm",
     "bestSeller": false
   },
   {
@@ -404,17 +404,6 @@
     "link": "https://www.lojakian.com.br/dobradica-reta-para-moveis-35mm-sem-pistao-com-2-unidades-14897/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172155/Dobradica-reta-para-moveis-35mm-sem-pistao-com-2-unidades.png?v=639057206720030000",
     "imageAlt": "Dobradica-reta-para-moveis-35mm-sem-pistao-com-2-unidades",
-    "bestSeller": false
-  },
-  {
-    "id": "4403",
-    "name": "Pano de Microfibra Limpa Vidro 35x35cm",
-    "reference": "14952",
-    "description": "O Pano de Microfibra Limpa Vidro 35x35cm foi desenvolvido especialmente para proporcionar limpeza eficiente de vidros e superfícies espelhadas, garantindo brilho, transparência e acabamento sem marcas.<br>Sua microfibra de alta qualidade remove poeira, gordura e impressões digitais sem riscar e sem soltar fiapos.<br><br><br>Ideal para uso em janelas, espelhos, box de banheiro, vitrines, mesas de vidro e para-brisas, podendo ser utilizado seco ou levemente úmido, com ou sem produtos de limpeza.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pano-de-microfibra-limpa-vidro-35x35cm-14952/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172010/Pano-de-Microfibra-Limpa-Vidro-35x35cm.png?v=639035661326430000",
-    "imageAlt": "Pano-de-Microfibra-Limpa-Vidro-35x35cm",
     "bestSeller": false
   },
   {
@@ -638,6 +627,17 @@
     "bestSeller": false
   },
   {
+    "id": "1311",
+    "name": "Projetor Led Solar 5W 6.000K Branca Fria Kian",
+    "reference": "15504",
+    "description": "O Projetor Solar Kian é 100% movida a energia solar, possui detector de movimento e acende automaticamente ao anoitecer. Possui bateria interna e substituível. Instalação sem a necessidade de fios ou acessórios extras. Possui autonomia de até 5 noites. Acenda suas Possibilidades com o SOL.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/projetor-led-solar-5w-6-000k-branca-fria-kian-15504/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171189/Projetor-Led-Solar-5W-6-000K-Branca-Fria-Kian.png?v=638639259230630000",
+    "imageAlt": "Projetor-Led-Solar-5W-6-000K-Branca-Fria-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "1153",
     "name": "Lâmpada Led MR11 Dimerizável 3,5W 2.700K Branca Quente Base GU10 Bivolt Kian",
     "reference": "12736",
@@ -646,28 +646,6 @@
     "link": "https://www.lojakian.com.br/lampada-led-mr11-dimerizavel-3-5w-2-700k-branca-quente-base-gu10-bivolt-kian-12736/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/168910/Lampada-Led-MR11-Dimerizavel-3-5W-2-700K-Branca-Quente-Base-GU10-Bivolt-Kian.png?v=638260933824330000",
     "imageAlt": "Lampada-Led-MR11-Dimerizavel-3-5W-2-700K-Branca-Quente-Base-GU10-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "1133",
-    "name": "Spot Embutir Quadrado P/Lâmpada PAR20 Kian",
-    "reference": "11794",
-    "description": "Possibilita uma rápida instalação para lâmpadas direcionais. Estes acessórios estão disponíveis nos modelos redondo e quadrado e contam com diversos tamanhos, garantindo inúmeras possibilidades de aplicação.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/spot-embutir-quadrado-p-lampada-par20-kian-11794/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170236/Spot-Embutir-Quadrado-P-Lampada-PAR20-Kian.jpg?v=638342808097370000",
-    "imageAlt": "Spot-Embutir-Quadrado-P-Lampada-PAR20-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "1123",
-    "name": "Spot Embutir Redondo P/Lâmpada AR70 Kian",
-    "reference": "11789",
-    "description": "Possibilita uma rápida instalação para lâmpadas direcionais. Estes acessórios estão disponíveis nos modelos redondo e quadrado e contam com diversos tamanhos, garantindo inúmeras possibilidades de aplicação.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/spot-embutir-redondo-p-lampada-ar70-kian-11789/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170231/Spot-Embutir-Redondo-P-Lampada-AR70-Kian.png?v=638342807807200000",
-    "imageAlt": "Spot-Embutir-Redondo-P-Lampada-AR70-Kian",
     "bestSeller": false
   },
   {
@@ -836,17 +814,6 @@
     "bestSeller": false
   },
   {
-    "id": "3053",
-    "name": "Lâmpada LED Globe 20W 4.000K Branca Neutra Bivolt E27 Kian Cx/10",
-    "reference": "24350",
-    "description": "Design com dimensões reduzidas para acompanhar as inovações do mercado. Produto certificado pelo Inmetro, traz alta potência e fluxo luminoso de até 4.000lm para aplicações em ambientes comerciais e industriais, como em galpões, lojas e ginásios.<br><br>",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lampada-led-globe-20w-4-000k-branca-neutra-bivolt-e27-kian-24350/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171119/Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10.png?v=638634856146930000",
-    "imageAlt": "Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10",
-    "bestSeller": false
-  },
-  {
     "id": "2525",
     "name": "Lanterna Tática LED 6.000K Branca Fria + COB 6.000K Branca Fria Recarregável Kian",
     "reference": "18648",
@@ -913,17 +880,6 @@
     "bestSeller": false
   },
   {
-    "id": "1311",
-    "name": "Projetor Led Solar 5W 6.000K Branca Fria Kian",
-    "reference": "15504",
-    "description": "O Projetor Solar Kian é 100% movida a energia solar, possui detector de movimento e acende automaticamente ao anoitecer. Possui bateria interna e substituível. Instalação sem a necessidade de fios ou acessórios extras. Possui autonomia de até 5 noites. Acenda suas Possibilidades com o SOL.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/projetor-led-solar-5w-6-000k-branca-fria-kian-15504/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171189/Projetor-Led-Solar-5W-6-000K-Branca-Fria-Kian.png?v=638639259230630000",
-    "imageAlt": "Projetor-Led-Solar-5W-6-000K-Branca-Fria-Kian",
-    "bestSeller": false
-  },
-  {
     "id": "742",
     "name": "Luminária De Mesa Flex Base Branca Base E27 Bivolt Kian",
     "reference": "7811",
@@ -968,6 +924,17 @@
     "bestSeller": false
   },
   {
+    "id": "4561",
+    "name": "Arandela Led Solar 4W Preto 6.500K Branca Fria IP65 Kian",
+    "reference": "14671",
+    "description": "A arandela LED solar 4W oferece iluminação branca fria (6.500K) com economia e praticidade. Possui acabamento preto, funcionamento por energia solar e proteção IP65, garantindo resistência à água e poeira. Ideal para áreas externas como jardins, muros e fachadas.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/arandela-led-solar-4w-preto-6-500k-branca-fria-ip65-kian-14671/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172226/Arandela-Led-Solar-4W-Preto-6-500K-Branca-Fria-IP65-Kian.png?v=639059761574700000",
+    "imageAlt": "Arandela-Led-Solar-4W-Preto-6-500K-Branca-Fria-IP65-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "4496",
     "name": "Pá Larga Jardinagem 12\"",
     "reference": "24054",
@@ -979,25 +946,14 @@
     "bestSeller": false
   },
   {
-    "id": "4339",
-    "name": "Mop Spray",
-    "reference": "14881",
-    "description": "O Mop Spray é a solução ideal para quem busca agilidade, praticidade e economia na limpeza da casa. <br>Com reservatório integrado e sistema de spray, ele dispensa o uso de baldes, facilitando a limpeza de diversos tipos de pisos.<br><br>Basta abastecer o reservatório com água ou produto de limpeza de sua preferência, acionar o gatilho e limpar com muito mais rapidez. <br>O pano de microfibra remove sujeiras leves e médias sem riscar o piso, garantindo um acabamento impecável.<br><br>Principais Benefícios:<br><br><br>Sistema spray integrado, sem necessidade de balde<br><br><br>Reservatório recarregável para água ou produtos de limpeza<br><br><br>Pano de microfibra lavável e reutilizável <br><br><br>Ideal para pisos frios, porcelanato, cerâmica, laminado e madeira tratada<br><br><br>Leve, ergonômico e fácil de usar",
+    "id": "4403",
+    "name": "Pano de Microfibra Limpa Vidro 35x35cm",
+    "reference": "14952",
+    "description": "O Pano de Microfibra Limpa Vidro 35x35cm foi desenvolvido especialmente para proporcionar limpeza eficiente de vidros e superfícies espelhadas, garantindo brilho, transparência e acabamento sem marcas.<br>Sua microfibra de alta qualidade remove poeira, gordura e impressões digitais sem riscar e sem soltar fiapos.<br><br><br>Ideal para uso em janelas, espelhos, box de banheiro, vitrines, mesas de vidro e para-brisas, podendo ser utilizado seco ou levemente úmido, com ou sem produtos de limpeza.",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/mop-spray-14881/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172091/Mop-Spray.png?v=639045998718330000",
-    "imageAlt": "Mop-Spray",
-    "bestSeller": false
-  },
-  {
-    "id": "4337",
-    "name": "Refil Para Mop Flat Essencial",
-    "reference": "18022",
-    "description": "Refil de reposição especialmente desenvolvido para mop flat Essencial com balde, garantindo desempenho superior na remoção de sujeira e alta absorção de líquidos.<br><br><br>Material: microfibra de alta performance<br><br><br>Fácil encaixe e troca rápida<br><br><br>Compatível com mop flat Essencial com balde",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/refil-para-mop-flat-essencial-18022/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171971/Refil-Para-Mop-Flat-Essencial.jpg?v=639033069246630000",
-    "imageAlt": "Refil-Para-Mop-Flat-Essencial",
+    "link": "https://www.lojakian.com.br/pano-de-microfibra-limpa-vidro-35x35cm-14952/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172010/Pano-de-Microfibra-Limpa-Vidro-35x35cm.png?v=639035661326430000",
+    "imageAlt": "Pano-de-Microfibra-Limpa-Vidro-35x35cm",
     "bestSeller": false
   },
   {
@@ -1111,17 +1067,6 @@
     "bestSeller": false
   },
   {
-    "id": "3819",
-    "name": "Abraçadeira Tipo U 1/2” x 14mm x 0,7mm Saco c/ 50",
-    "reference": "13443",
-    "description": "A Abraçadeira Tipo U é ideal para fixação de tubos, cabos, conduítes e estruturas metálicas, garantindo estabilidade e segurança em instalações industriais, automotivas e de construção. Corpo produzido em aço carbono e acabamento galvanizado , oferece excelente durabilidade, suporte firme e acabamento que evita corrosão. Construção robusta para suportar cargas e vibrações ,fácil instalação com sistema de porcas e arruelas, versátil para aplicações mecânicas, elétricas e estruturais, disponível em diversas medidas para diferentes diâmetros.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/abracadeira-tipo-u-1-2--x-14mm-x-0-7mm-saco-c--50-13443/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171710/Abracadeira-Tipo-U-1-2--x-14mm-x-0-7mm-Saco-c--50.png?v=638987358431070000",
-    "imageAlt": "Abracadeira-Tipo-U-1-2--x-14mm-x-0-7mm-Saco-c--50",
-    "bestSeller": false
-  },
-  {
     "id": "3383",
     "name": "Luminária Led Painel BKL Quadrada Embutir Branca 12W 6.000K Branca Fria Bivolt Kian",
     "reference": "24606",
@@ -1133,14 +1078,14 @@
     "bestSeller": false
   },
   {
-    "id": "3185",
-    "name": "Cafeteira Elétrica 30 xícaras 127V Preto CF-100 Kian",
-    "reference": "24746",
-    "description": "Ideal para quem busca praticidade e qualidade no preparo do café. Com 800W de potência, esta cafeteira combina eficiência e funcionalidade, sendo perfeita para o uso diário. Possui uma jarra de vidro temperado, que não deixa resíduos ou odores, além de ser durável e fácil de limpar.",
+    "id": "3053",
+    "name": "Lâmpada LED Globe 20W 4.000K Branca Neutra Bivolt E27 Kian Cx/10",
+    "reference": "24350",
+    "description": "Design com dimensões reduzidas para acompanhar as inovações do mercado. Produto certificado pelo Inmetro, traz alta potência e fluxo luminoso de até 4.000lm para aplicações em ambientes comerciais e industriais, como em galpões, lojas e ginásios.<br><br>",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/cafeteira-eletrica-30-xicaras-127v-preto-cf-100-kian-24746/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171319/Cafeteira-Eletrica-30-xicaras-127V-Preto-CF-100-Kian.png?v=638659949569930000",
-    "imageAlt": "Cafeteira-Eletrica-30-xicaras-127V-Preto-CF-100-Kian",
+    "link": "https://www.lojakian.com.br/lampada-led-globe-20w-4-000k-branca-neutra-bivolt-e27-kian-24350/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171119/Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10.png?v=638634856146930000",
+    "imageAlt": "Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10",
     "bestSeller": false
   },
   {
@@ -1174,28 +1119,6 @@
     "link": "https://www.lojakian.com.br/arandela-led-wall-light-branca-3w-6-500k-branca-fria-bivolt-kian-12823/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169033/Arandela-Led-Wall-Light-Branca-3W-6-500K-Branca-Fria-Bivolt-Kian.png?v=638260940571700000",
     "imageAlt": "Arandela-Led-Wall-Light-Branca-3W-6-500K-Branca-Fria-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "930",
-    "name": "Luminária de Mesa Led Light 4W Rosa 5.000K Branca Fria Bivolt Kian",
-    "reference": "10613",
-    "description": "Use a iluminação ao seu favor para atividades que demandam atenção e inspiram produtividade. São 4 diferentes modelos de Luminárias de Mesa Kian para iluminar seu escritório, levando estilo, eficiência e praticidade para a rotina dos usuários.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-de-mesa-led-light-4w-rosa-5-000k-branca-fria-bivolt-kian-10613/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171151/Luminaria-de-Mesa-Led-Light-4W-Rosa-5-000K-Branca-Fria-Bivolt-Kian.png?v=638639249443930000",
-    "imageAlt": "Luminaria-de-Mesa-Led-Light-4W-Rosa-5-000K-Branca-Fria-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "926",
-    "name": "Luminária de Mesa Led Light 4W Azul 5.000K Branca Fria Bivolt Kian",
-    "reference": "10611",
-    "description": "Use a iluminação ao seu favor para atividades que demandam atenção e inspiram produtividade. São 4 diferentes modelos de Luminárias de Mesa Kian para iluminar seu escritório, levando estilo, eficiência e praticidade para a rotina dos usuários.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-de-mesa-led-light-4w-azul-5-000k-branca-fria-bivolt-kian-10611/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171146/Luminaria-de-Mesa-Led-Light-4W-Azul-5-000K-Branca-Fria-Bivolt-Kian.png?v=638639248667800000",
-    "imageAlt": "Luminaria-de-Mesa-Led-Light-4W-Azul-5-000K-Branca-Fria-Bivolt-Kian",
     "bestSeller": false
   },
   {
@@ -1287,36 +1210,14 @@
     "bestSeller": false
   },
   {
-    "id": "3623",
-    "name": "Luminária Led Painel Recuado Quadrada Sobrepor 24W 3.000K Branca Quente Bivolt Kian",
-    "reference": "27396",
-    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
+    "id": "3819",
+    "name": "Abraçadeira Tipo U 1/2” x 14mm x 0,7mm Saco c/ 50",
+    "reference": "13443",
+    "description": "A Abraçadeira Tipo U é ideal para fixação de tubos, cabos, conduítes e estruturas metálicas, garantindo estabilidade e segurança em instalações industriais, automotivas e de construção. Corpo produzido em aço carbono e acabamento galvanizado , oferece excelente durabilidade, suporte firme e acabamento que evita corrosão. Construção robusta para suportar cargas e vibrações ,fácil instalação com sistema de porcas e arruelas, versátil para aplicações mecânicas, elétricas e estruturais, disponível em diversas medidas para diferentes diâmetros.",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-sobrepor-24w-3-000k-branca-quente-bivolt-kian-27396/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171588/Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-24W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773965011400000",
-    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-24W-3-000K-Branca-Quente-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "3619",
-    "name": "Luminária Led Painel Recuado Quadrada Sobrepor 18W 3.000K Branca Quente Bivolt Kian",
-    "reference": "27394",
-    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-sobrepor-18w-3-000k-branca-quente-bivolt-kian-27394/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171586/Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-18W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773959689300000",
-    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-18W-3-000K-Branca-Quente-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "3611",
-    "name": "Luminária Led Painel Recuado Quadrada Embutir 24W 3.000K Branca Quente Bivolt Kian",
-    "reference": "27390",
-    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-embutir-24w-3-000k-branca-quente-bivolt-kian-27390/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171582/Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773958930130000",
-    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-3-000K-Branca-Quente-Bivolt-Kian",
+    "link": "https://www.lojakian.com.br/abracadeira-tipo-u-1-2--x-14mm-x-0-7mm-saco-c--50-13443/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171710/Abracadeira-Tipo-U-1-2--x-14mm-x-0-7mm-Saco-c--50.png?v=638987358431070000",
+    "imageAlt": "Abracadeira-Tipo-U-1-2--x-14mm-x-0-7mm-Saco-c--50",
     "bestSeller": false
   },
   {
@@ -1496,17 +1397,6 @@
     "bestSeller": false
   },
   {
-    "id": "4561",
-    "name": "Arandela Led Solar 4W Preto 6.500K Branca Fria IP65 Kian",
-    "reference": "14671",
-    "description": "A arandela LED solar 4W oferece iluminação branca fria (6.500K) com economia e praticidade. Possui acabamento preto, funcionamento por energia solar e proteção IP65, garantindo resistência à água e poeira. Ideal para áreas externas como jardins, muros e fachadas.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/arandela-led-solar-4w-preto-6-500k-branca-fria-ip65-kian-14671/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172226/Arandela-Led-Solar-4W-Preto-6-500K-Branca-Fria-IP65-Kian.png?v=639059761574700000",
-    "imageAlt": "Arandela-Led-Solar-4W-Preto-6-500K-Branca-Fria-IP65-Kian",
-    "bestSeller": false
-  },
-  {
     "id": "4560",
     "name": "Luminária LED Sobrepor Linear T5 120cm 18W 3000K Branca Quente com Interruptor Bivolt Kian",
     "reference": "28362",
@@ -1581,6 +1471,28 @@
     "link": "https://www.lojakian.com.br/rodo-para-pia-24cm-branco-e-verde-22954/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172001/Rodo-Para-Pia-24cm-Branco-e-Verde.jpg?v=639034791569800000",
     "imageAlt": "Rodo-Para-Pia-24cm-Branco-e-Verde",
+    "bestSeller": false
+  },
+  {
+    "id": "4339",
+    "name": "Mop Spray",
+    "reference": "14881",
+    "description": "O Mop Spray é a solução ideal para quem busca agilidade, praticidade e economia na limpeza da casa. <br>Com reservatório integrado e sistema de spray, ele dispensa o uso de baldes, facilitando a limpeza de diversos tipos de pisos.<br><br>Basta abastecer o reservatório com água ou produto de limpeza de sua preferência, acionar o gatilho e limpar com muito mais rapidez. <br>O pano de microfibra remove sujeiras leves e médias sem riscar o piso, garantindo um acabamento impecável.<br><br>Principais Benefícios:<br><br><br>Sistema spray integrado, sem necessidade de balde<br><br><br>Reservatório recarregável para água ou produtos de limpeza<br><br><br>Pano de microfibra lavável e reutilizável <br><br><br>Ideal para pisos frios, porcelanato, cerâmica, laminado e madeira tratada<br><br><br>Leve, ergonômico e fácil de usar",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/mop-spray-14881/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172091/Mop-Spray.png?v=639045998718330000",
+    "imageAlt": "Mop-Spray",
+    "bestSeller": false
+  },
+  {
+    "id": "4337",
+    "name": "Refil Para Mop Flat Essencial",
+    "reference": "18022",
+    "description": "Refil de reposição especialmente desenvolvido para mop flat Essencial com balde, garantindo desempenho superior na remoção de sujeira e alta absorção de líquidos.<br><br><br>Material: microfibra de alta performance<br><br><br>Fácil encaixe e troca rápida<br><br><br>Compatível com mop flat Essencial com balde",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/refil-para-mop-flat-essencial-18022/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171971/Refil-Para-Mop-Flat-Essencial.jpg?v=639033069246630000",
+    "imageAlt": "Refil-Para-Mop-Flat-Essencial",
     "bestSeller": false
   },
   {
@@ -1958,6 +1870,28 @@
     "bestSeller": false
   },
   {
+    "id": "3623",
+    "name": "Luminária Led Painel Recuado Quadrada Sobrepor 24W 3.000K Branca Quente Bivolt Kian",
+    "reference": "27396",
+    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-sobrepor-24w-3-000k-branca-quente-bivolt-kian-27396/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171588/Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-24W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773965011400000",
+    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-24W-3-000K-Branca-Quente-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "3619",
+    "name": "Luminária Led Painel Recuado Quadrada Sobrepor 18W 3.000K Branca Quente Bivolt Kian",
+    "reference": "27394",
+    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-sobrepor-18w-3-000k-branca-quente-bivolt-kian-27394/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171586/Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-18W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773959689300000",
+    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-18W-3-000K-Branca-Quente-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "3617",
     "name": "Luminária Led Painel Recuado Quadrada Sobrepor 12W 6.000K Branca Fria Bivolt Kian",
     "reference": "27393",
@@ -1977,6 +1911,17 @@
     "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-sobrepor-12w-3-000k-branca-quente-bivolt-kian-27392/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171584/Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-12W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773959392630000",
     "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Sobrepor-12W-3-000K-Branca-Quente-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "3611",
+    "name": "Luminária Led Painel Recuado Quadrada Embutir 24W 3.000K Branca Quente Bivolt Kian",
+    "reference": "27390",
+    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-embutir-24w-3-000k-branca-quente-bivolt-kian-27390/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171582/Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773958930130000",
+    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-3-000K-Branca-Quente-Bivolt-Kian",
     "bestSeller": false
   },
   {
@@ -2230,6 +2175,17 @@
     "link": "https://www.lojakian.com.br/cafeteira-eletrica-30-xicaras-220v-preto-cf-101-kian-24747/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171307/Cafeteira-Eletrica-30-xicaras-220V-Preto-CF-101-Kian.png?v=638659944147270000",
     "imageAlt": "Cafeteira-Eletrica-30-xicaras-220V-Preto-CF-101-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "3185",
+    "name": "Cafeteira Elétrica 30 xícaras 127V Preto CF-100 Kian",
+    "reference": "24746",
+    "description": "Ideal para quem busca praticidade e qualidade no preparo do café. Com 800W de potência, esta cafeteira combina eficiência e funcionalidade, sendo perfeita para o uso diário. Possui uma jarra de vidro temperado, que não deixa resíduos ou odores, além de ser durável e fácil de limpar.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/cafeteira-eletrica-30-xicaras-127v-preto-cf-100-kian-24746/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171319/Cafeteira-Eletrica-30-xicaras-127V-Preto-CF-100-Kian.png?v=638659949569930000",
+    "imageAlt": "Cafeteira-Eletrica-30-xicaras-127V-Preto-CF-100-Kian",
     "bestSeller": false
   },
   {
@@ -2508,6 +2464,17 @@
     "bestSeller": false
   },
   {
+    "id": "1133",
+    "name": "Spot Embutir Quadrado P/Lâmpada PAR20 Kian",
+    "reference": "11794",
+    "description": "Possibilita uma rápida instalação para lâmpadas direcionais. Estes acessórios estão disponíveis nos modelos redondo e quadrado e contam com diversos tamanhos, garantindo inúmeras possibilidades de aplicação.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/spot-embutir-quadrado-p-lampada-par20-kian-11794/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170236/Spot-Embutir-Quadrado-P-Lampada-PAR20-Kian.jpg?v=638342808097370000",
+    "imageAlt": "Spot-Embutir-Quadrado-P-Lampada-PAR20-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "1129",
     "name": "Spot Embutir Quadrado P/Lâmpada AR111 Kian",
     "reference": "11792",
@@ -2538,6 +2505,17 @@
     "link": "https://www.lojakian.com.br/spot-embutir-quadrado-p-lampada-ar70-kian-11790/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/168845/Spot-Embutir-Quadrado-P-Lampada-AR70-Kian.png?v=638260930717630000",
     "imageAlt": "Spot-Embutir-Quadrado-P-Lampada-AR70-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "1123",
+    "name": "Spot Embutir Redondo P/Lâmpada AR70 Kian",
+    "reference": "11789",
+    "description": "Possibilita uma rápida instalação para lâmpadas direcionais. Estes acessórios estão disponíveis nos modelos redondo e quadrado e contam com diversos tamanhos, garantindo inúmeras possibilidades de aplicação.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/spot-embutir-redondo-p-lampada-ar70-kian-11789/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170231/Spot-Embutir-Redondo-P-Lampada-AR70-Kian.png?v=638342807807200000",
+    "imageAlt": "Spot-Embutir-Redondo-P-Lampada-AR70-Kian",
     "bestSeller": false
   },
   {
@@ -2736,6 +2714,28 @@
     "link": "https://www.lojakian.com.br/lampada-led-par20-6w-azul-base-e27-bivolt-kian-10643/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172785/Lampada-Led-PAR20-6W-Azul-Base-E27-Bivolt-Kian.png?v=639274992706130000",
     "imageAlt": "Lampada-Led-PAR20-6W-Azul-Base-E27-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "930",
+    "name": "Luminária de Mesa Led Light 4W Rosa 5.000K Branca Fria Bivolt Kian",
+    "reference": "10613",
+    "description": "Use a iluminação ao seu favor para atividades que demandam atenção e inspiram produtividade. São 4 diferentes modelos de Luminárias de Mesa Kian para iluminar seu escritório, levando estilo, eficiência e praticidade para a rotina dos usuários.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-de-mesa-led-light-4w-rosa-5-000k-branca-fria-bivolt-kian-10613/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171151/Luminaria-de-Mesa-Led-Light-4W-Rosa-5-000K-Branca-Fria-Bivolt-Kian.png?v=638639249443930000",
+    "imageAlt": "Luminaria-de-Mesa-Led-Light-4W-Rosa-5-000K-Branca-Fria-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "926",
+    "name": "Luminária de Mesa Led Light 4W Azul 5.000K Branca Fria Bivolt Kian",
+    "reference": "10611",
+    "description": "Use a iluminação ao seu favor para atividades que demandam atenção e inspiram produtividade. São 4 diferentes modelos de Luminárias de Mesa Kian para iluminar seu escritório, levando estilo, eficiência e praticidade para a rotina dos usuários.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-de-mesa-led-light-4w-azul-5-000k-branca-fria-bivolt-kian-10611/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171146/Luminaria-de-Mesa-Led-Light-4W-Azul-5-000K-Branca-Fria-Bivolt-Kian.png?v=638639248667800000",
+    "imageAlt": "Luminaria-de-Mesa-Led-Light-4W-Azul-5-000K-Branca-Fria-Bivolt-Kian",
     "bestSeller": false
   },
   {
@@ -3058,17 +3058,6 @@
     "bestSeller": false
   },
   {
-    "id": "4052",
-    "name": "Cantoneira Mão Francesa Leve 5\" x 6\" x 0.7mm",
-    "reference": "13413",
-    "description": "A cantoneira mão francesa leve é a solução ideal para quem busca um suporte compacto, prático e econômico para prateleiras de uso leve. Fabricada em aço estampado, acabamento e pintura branca, oferece estabilidade suficiente para itens pequenos e objetos do dia a dia.<br>Perfeita para prateleiras menores utilizadas em escritórios, cozinhas, lavanderias, quartos, banheiros e áreas de organização. Seu design discreto facilita a integração com qualquer estilo de ambiente, garantindo uma instalação rápida e eficiente.<br>",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/cantoneira-mao-francesa-leve-5--x-6--x-0-7mm-13413/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171806/Cantoneira-Mao-Francesa-Leve-5--x-6--x-0-7mm.png?v=638991740768830000",
-    "imageAlt": "Cantoneira-Mao-Francesa-Leve-5--x-6--x-0-7mm",
-    "bestSeller": false
-  },
-  {
     "id": "2443",
     "name": "Painel Led Sobrepor 36W 120x15cm 4,000k Branca Neutra Caixa Alta Kian",
     "reference": "19495",
@@ -3077,17 +3066,6 @@
     "link": "https://www.lojakian.com.br/painel-led-sobrepor-36w-120x15cm-4-000k-branca-neutra-caixa-alta-kian-19495/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169934/Painel-Led-Sobrepor-36W-120x15cm-4-000k-Branca-Neutra-Caixa-Alta-Kian.png?v=638261004168670000",
     "imageAlt": "Painel-Led-Sobrepor-36W-120x15cm-4-000k-Branca-Neutra-Caixa-Alta-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "4413",
-    "name": "Pano Multiuso Azul NT 50X30cm PCT C/10un",
-    "reference": "21801",
-    "description": "O Pano Multiuso Azul NT 50x30cm em pacote com 10 unidades é indicado para limpeza eficiente e segura em ambientes que exigem alto padrão de higiene.<br>Fabricado em tecido não tecido (NT), oferece excelente absorção de líquidos e sujeiras, sendo prático, resistente e descartável.<br><br><br>Ideal para uso em indústrias, cozinhas industriais, restaurantes, clínicas, hospitais, laboratórios, oficinas e empresas de limpeza, contribuindo para maior controle de contaminação e agilidade no dia a dia.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pano-multiuso-azul-nt-50x30cm-pct-c-10un-21801/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172023/Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un.png?v=639035673030900000",
-    "imageAlt": "Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un",
     "bestSeller": false
   },
   {
@@ -3124,17 +3102,6 @@
     "bestSeller": false
   },
   {
-    "id": "5641",
-    "name": "Dobradiça Galvanizada Pino Reversível 1.1/2\"x1' com 3 unidades",
-    "reference": "13451",
-    "description": "A Dobradiça Galvanizada Pino Reversível 1.1/2\" x 1\" é a solução ideal para quem busca praticidade, resistência e acabamento de qualidade em projetos de móveis, portas leves, caixas, armários e pequenas estruturas. Fabricada em aço com acabamento galvanizado, oferece maior proteção contra corrosão e desgaste, garantindo durabilidade e excelente desempenho no uso diário.<br><br>O modelo conta com pino reversível, permitindo maior versatilidade na instalação e adaptação a diferentes tipos de abertura. O kit acompanha 3 unidades, proporcionando melhor custo-benefício para montagens, reparos e manutenções.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/dobradica-galvanizada-pino-reversivel-1-1-2-x1--com-3-unidades-13451/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172783/Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades.png?v=639160235086930000",
-    "imageAlt": "Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades",
-    "bestSeller": false
-  },
-  {
     "id": "3985",
     "name": "Martelo de Borracha Branco 60mm",
     "reference": "12439",
@@ -3146,14 +3113,25 @@
     "bestSeller": false
   },
   {
-    "id": "3609",
-    "name": "Luminária Led Painel Recuado Quadrada Embutir 18W 6.000K Branca Fria Bivolt Kian",
-    "reference": "27389",
-    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
+    "id": "5641",
+    "name": "Dobradiça Galvanizada Pino Reversível 1.1/2\"x1' com 3 unidades",
+    "reference": "13451",
+    "description": "A Dobradiça Galvanizada Pino Reversível 1.1/2\" x 1\" é a solução ideal para quem busca praticidade, resistência e acabamento de qualidade em projetos de móveis, portas leves, caixas, armários e pequenas estruturas. Fabricada em aço com acabamento galvanizado, oferece maior proteção contra corrosão e desgaste, garantindo durabilidade e excelente desempenho no uso diário.<br><br>O modelo conta com pino reversível, permitindo maior versatilidade na instalação e adaptação a diferentes tipos de abertura. O kit acompanha 3 unidades, proporcionando melhor custo-benefício para montagens, reparos e manutenções.",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-embutir-18w-6-000k-branca-fria-bivolt-kian-27389/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171581/Luminaria-Led-Painel-Recuado-Quadrada-Embutir-18W-6-000K-Branca-Fria-Bivolt-Kian.png?v=638773953116330000",
-    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Embutir-18W-6-000K-Branca-Fria-Bivolt-Kian",
+    "link": "https://www.lojakian.com.br/dobradica-galvanizada-pino-reversivel-1-1-2-x1--com-3-unidades-13451/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172783/Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades.png?v=639160235086930000",
+    "imageAlt": "Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades",
+    "bestSeller": false
+  },
+  {
+    "id": "4413",
+    "name": "Pano Multiuso Azul NT 50X30cm PCT C/10un",
+    "reference": "21801",
+    "description": "O Pano Multiuso Azul NT 50x30cm em pacote com 10 unidades é indicado para limpeza eficiente e segura em ambientes que exigem alto padrão de higiene.<br>Fabricado em tecido não tecido (NT), oferece excelente absorção de líquidos e sujeiras, sendo prático, resistente e descartável.<br><br><br>Ideal para uso em indústrias, cozinhas industriais, restaurantes, clínicas, hospitais, laboratórios, oficinas e empresas de limpeza, contribuindo para maior controle de contaminação e agilidade no dia a dia.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pano-multiuso-azul-nt-50x30cm-pct-c-10un-21801/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172023/Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un.png?v=639035673030900000",
+    "imageAlt": "Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un",
     "bestSeller": false
   },
   {
@@ -3938,6 +3916,17 @@
     "bestSeller": false
   },
   {
+    "id": "4052",
+    "name": "Cantoneira Mão Francesa Leve 5\" x 6\" x 0.7mm",
+    "reference": "13413",
+    "description": "A cantoneira mão francesa leve é a solução ideal para quem busca um suporte compacto, prático e econômico para prateleiras de uso leve. Fabricada em aço estampado, acabamento e pintura branca, oferece estabilidade suficiente para itens pequenos e objetos do dia a dia.<br>Perfeita para prateleiras menores utilizadas em escritórios, cozinhas, lavanderias, quartos, banheiros e áreas de organização. Seu design discreto facilita a integração com qualquer estilo de ambiente, garantindo uma instalação rápida e eficiente.<br>",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/cantoneira-mao-francesa-leve-5--x-6--x-0-7mm-13413/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171806/Cantoneira-Mao-Francesa-Leve-5--x-6--x-0-7mm.png?v=638991740768830000",
+    "imageAlt": "Cantoneira-Mao-Francesa-Leve-5--x-6--x-0-7mm",
+    "bestSeller": false
+  },
+  {
     "id": "4048",
     "name": "Broxa de Nylon Retangular 17cm x 17 cm",
     "reference": "14114",
@@ -4342,6 +4331,17 @@
     "link": "https://www.lojakian.com.br/abracadeira-rosca-sem-fim-16-a-25mm-x-8mm-saco-c--100-13420/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171702/Abracadeira-Rosca-Sem-Fim-16-a-25mm-x-8mm-Saco-c--100.png?v=638987274407230000",
     "imageAlt": "Abracadeira-Rosca-Sem-Fim-16-a-25mm-x-8mm-Saco-c--100",
+    "bestSeller": false
+  },
+  {
+    "id": "3609",
+    "name": "Luminária Led Painel Recuado Quadrada Embutir 18W 6.000K Branca Fria Bivolt Kian",
+    "reference": "27389",
+    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-embutir-18w-6-000k-branca-fria-bivolt-kian-27389/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171581/Luminaria-Led-Painel-Recuado-Quadrada-Embutir-18W-6-000K-Branca-Fria-Bivolt-Kian.png?v=638773953116330000",
+    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Embutir-18W-6-000K-Branca-Fria-Bivolt-Kian",
     "bestSeller": false
   },
   {
