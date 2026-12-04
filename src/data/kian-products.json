@@ -176,17 +176,6 @@
     "bestSeller": true
   },
   {
-    "id": "3401",
-    "name": "Luminária Led Painel BKL Redonda Embutir Branca 24W 6.000K Branca Fria Bivolt Kian",
-    "reference": "24618",
-    "description": "O melhor da tecnologia LED Backlight para proporcionar uma iluminação mais uniforme, com melhor desempenho e eficiência luminosa.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-led-painel-bkl-quadrada-embutir-branca-24w-6-000k-branca-fria-bivolt-kian-24618/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171439/Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-24W-6-000K-Branca-Fria-Bivolt-Kian.png?v=638733168721300000",
-    "imageAlt": "Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-24W-6-000K-Branca-Fria-Bivolt-Kian",
-    "bestSeller": true
-  },
-  {
     "id": "2633",
     "name": "Luminária Led Tartaruga Preta Oval 18W 4.000K Branca Neutra Bivolt Kian",
     "reference": "20445",
@@ -264,39 +253,6 @@
     "bestSeller": true
   },
   {
-    "id": "5201",
-    "name": "Tapate Para Banheiro Antideslizante de Microfibra Bolinha Branco",
-    "reference": "22695",
-    "description": "O Tapete para Banheiro Antideslizante de Microfibra Bolinha Branco é ideal para garantir conforto, segurança e higiene no banheiro. Produzido em microfibra macia e absorvente, oferece toque agradável e rápida secagem. Com base antiderrapante, evita escorregões, proporcionando segurança ao pisar. Seu design com bolinhas e acabamento branco combina com qualquer decoração, deixando o ambiente organizado e elegante.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/tapate-para-banheiro-antideslizante-de-microfibra-bolinha-branco-22695/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172555/Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco.png?v=639083170398400000",
-    "imageAlt": "Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco",
-    "bestSeller": false
-  },
-  {
-    "id": "5187",
-    "name": "Cantoneira Mão Francesa Branca Para Trilho 30cm",
-    "reference": "20610",
-    "description": "A Cantoneira Mão Francesa Branca para Trilho 30cm é ideal para sustentar prateleiras de médio porte com segurança e estabilidade. Fabricada em aço resistente com acabamento branco, oferece durabilidade e firmeza na fixação. Compatível com trilhos padrão, permite fácil instalação e ajuste de altura, sendo perfeita para organizar ambientes residenciais, comerciais e escritórios com praticidade e acabamento discreto.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/cantoneira-mao-francesa-branca-para-trilho-30cm-20610/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172537/Cantoneira-Mao-Francesa-Branca-Para-Trilho-30cm.png?v=639083140391400000",
-    "imageAlt": "Cantoneira-Mao-Francesa-Branca-Para-Trilho-30cm",
-    "bestSeller": false
-  },
-  {
-    "id": "5182",
-    "name": "Cantoneira Mão Francesa Branca Para Trilho 20cm",
-    "reference": "20608",
-    "description": "A Cantoneira Mão Francesa Branca para Trilho 20cm é ideal para sustentar prateleiras leves e médias com segurança e praticidade. Fabricada em aço resistente com acabamento branco, garante durabilidade e firmeza na fixação. Compatível com trilhos padrão, permite fácil instalação e ajuste de altura, sendo perfeita para organizar ambientes residenciais, comerciais e escritórios com acabamento discreto e elegante.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/cantoneira-mao-francesa-branca-para-trilho-20cm-20608/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172535/Cantoneira-Mao-Francesa-Branca-Para-Trilho-20cm.png?v=639083139843470000",
-    "imageAlt": "Cantoneira-Mao-Francesa-Branca-Para-Trilho-20cm",
-    "bestSeller": false
-  },
-  {
     "id": "4787",
     "name": "Luminária Led Painel BKL Redonda Sobrepor Branca 12W 6.000K Branca Fria Bivolt Kian",
     "reference": "24636",
@@ -305,7 +261,7 @@
     "link": "https://www.lojakian.com.br/luminaria-led-painel-bkl-redonda-sobrepor-branca-12w-6-000k-branca-fria-bivolt-kian-24636/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172321/Luminaria-Led-Painel-BKL-Redonda-Sobrepor-Branca-12W-6-000K-Branca-Fria-Bivolt-Kian.png?v=639064089195270000",
     "imageAlt": "Luminaria-Led-Painel-BKL-Redonda-Sobrepor-Branca-12W-6-000K-Branca-Fria-Bivolt-Kian",
-    "bestSeller": false
+    "bestSeller": true
   },
   {
     "id": "4771",
@@ -429,6 +385,17 @@
     "bestSeller": false
   },
   {
+    "id": "3401",
+    "name": "Luminária Led Painel BKL Redonda Embutir Branca 24W 6.000K Branca Fria Bivolt Kian",
+    "reference": "24618",
+    "description": "O melhor da tecnologia LED Backlight para proporcionar uma iluminação mais uniforme, com melhor desempenho e eficiência luminosa.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-led-painel-bkl-quadrada-embutir-branca-24w-6-000k-branca-fria-bivolt-kian-24618/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171439/Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-24W-6-000K-Branca-Fria-Bivolt-Kian.png?v=638733168721300000",
+    "imageAlt": "Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-24W-6-000K-Branca-Fria-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "970",
     "name": "Lâmpada Led MR16 4W Azul Base GU10 Bivolt Kian",
     "reference": "10653",
@@ -440,14 +407,14 @@
     "bestSeller": false
   },
   {
-    "id": "588",
-    "name": "Lâmpada Halógena PAR20 50W Luz Vermelha 127V Kian",
-    "reference": "4762",
-    "description": "A Halógena PAR ganhou espaço entre os amantes da decoração por proporcionar iluminação direcionada e na medida certa, trazendo sofisticação e potencializando a beleza de itens decorativos de uma casa ou produtos à venda em um estabelecimento comercial. Mais econômica e com maior durabilidade, quando comparada às Incandescentes, é a opção perfeita para iluminação de destaque em ambientes comerciais e residenciais.",
+    "id": "5201",
+    "name": "Tapate Para Banheiro Antideslizante de Microfibra Bolinha Branco",
+    "reference": "22695",
+    "description": "O Tapete para Banheiro Antideslizante de Microfibra Bolinha Branco é ideal para garantir conforto, segurança e higiene no banheiro. Produzido em microfibra macia e absorvente, oferece toque agradável e rápida secagem. Com base antiderrapante, evita escorregões, proporcionando segurança ao pisar. Seu design com bolinhas e acabamento branco combina com qualquer decoração, deixando o ambiente organizado e elegante.",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lampada-halogena-par20-50w-luz-vermelha-127v-kian-4762/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167625/Lampada-Halogena-PAR20-50W-Luz-Vermelha-127V-Kian.jpg?v=638260855655170000",
-    "imageAlt": "Lampada-Halogena-PAR20-50W-Luz-Vermelha-127V-Kian",
+    "link": "https://www.lojakian.com.br/tapate-para-banheiro-antideslizante-de-microfibra-bolinha-branco-22695/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172555/Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco.png?v=639083170398400000",
+    "imageAlt": "Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco",
     "bestSeller": false
   },
   {
@@ -638,6 +605,17 @@
     "bestSeller": false
   },
   {
+    "id": "5187",
+    "name": "Cantoneira Mão Francesa Branca Para Trilho 30cm",
+    "reference": "20610",
+    "description": "A Cantoneira Mão Francesa Branca para Trilho 30cm é ideal para sustentar prateleiras de médio porte com segurança e estabilidade. Fabricada em aço resistente com acabamento branco, oferece durabilidade e firmeza na fixação. Compatível com trilhos padrão, permite fácil instalação e ajuste de altura, sendo perfeita para organizar ambientes residenciais, comerciais e escritórios com praticidade e acabamento discreto.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/cantoneira-mao-francesa-branca-para-trilho-30cm-20610/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172537/Cantoneira-Mao-Francesa-Branca-Para-Trilho-30cm.png?v=639083140391400000",
+    "imageAlt": "Cantoneira-Mao-Francesa-Branca-Para-Trilho-30cm",
+    "bestSeller": false
+  },
+  {
     "id": "4466",
     "name": "DOBRADIÇA RETA PARA MÓVEIS 35MM SEM PISTÃO COM 2 UNIDADES",
     "reference": "14897",
@@ -737,14 +715,14 @@
     "bestSeller": false
   },
   {
-    "id": "2881",
-    "name": "Mini Luminária LED USB 3.000K Branca Quente Touch Kian",
-    "reference": "24137",
-    "description": "Uma opção prática e versátil para iluminar ambientes de forma sutil. Ela é conectada diretamente à porta USB do computador ou carregador de celular. Seu design compacto e elegante permite que seja facilmente transportada para qualquer lugar, sendo uma ótima opção para quem precisa de uma fonte de luz portátil.",
+    "id": "2525",
+    "name": "Lanterna Tática LED 6.000K Branca Fria + COB 6.000K Branca Fria Recarregável Kian",
+    "reference": "18648",
+    "description": "Equipamento portátil e compacto que emite luz concentrada e funciona com efeito de luz estroboscópia (luz pisca-alerta) e foco ajustável. Possibilita o carregamento em qualquer porta USB disponível, não sendo necessário se preocupar em comprar pilhas ou baterias novas.",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/mini-luminaria-led-usb-3-000k-branca-quente-touch-kian-24137/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170591/Mini-Luminaria-LED-USB-3-000K-Branca-Quente-Touch-Kian.png?v=638539871362800000",
-    "imageAlt": "Mini-Luminaria-LED-USB-3-000K-Branca-Quente-Touch-Kian",
+    "link": "https://www.lojakian.com.br/lanterna-tatica-led-6-000k-branca-fria---cob-6-000k-branca-fria-recarregavel-kian-18648/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169993/Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian.png?v=638267537281600000",
+    "imageAlt": "Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian",
     "bestSeller": false
   },
   {
@@ -935,14 +913,14 @@
     "bestSeller": false
   },
   {
-    "id": "4062",
-    "name": "Capa Para Volante Preto",
-    "reference": "24112",
-    "description": "A capa para volante preta é ideal para quem busca conforto, aderência e proteção no dia a dia. Fabricada em polímeros, melhora o controle da direção, evita o desgaste natural do volante e oferece uma pegada mais segura durante a condução.<br>Com design preto clássico, combina perfeitamente com qualquer interior automotivo, deixando o carro mais elegante e moderno. Fácil de instalar, adapta-se à maioria dos volantes graças ao encaixe firme e flexível.<br>Perfeita para quem deseja estilo, segurança e maior durabilidade no uso diário do veículo.<br>",
+    "id": "4013",
+    "name": "Bandeja Para Pintura 17cm",
+    "reference": "14105",
+    "description": "A bandeja para pintura 17 cm é o acessório ideal para quem busca agilidade, praticidade e organização em trabalhos de pintura. Desenvolvida para uso com rolos de até 17 cm, ela possui frisos removedores do excesso de tinta, garantindo aplicação uniforme e acabamento profissional.<br>Fabricado em polipropileno, a bandeja é leve, durável e fácil de limpar, sendo perfeita para pinturas residenciais, reformas, manutenção e trabalhos profissionais. Sua estrutura estável evita desperdício e facilita o manuseio da tinta durante o uso.<br>Indispensável para pintores, profissionais de obra e quem deseja pintar paredes, portas, móveis ou superfícies diversas com mais eficiência.<br>",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/capa-para-volante-preto-24112/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171813/Capa-Para-Volante-Preto.png?v=638991741979130000",
-    "imageAlt": "Capa-Para-Volante-Preto",
+    "link": "https://www.lojakian.com.br/bandeja-para-pintura-17cm-14105/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171788/Bandeja-Para-Pintura-17cm.png?v=638990928495700000",
+    "imageAlt": "Bandeja-Para-Pintura-17cm",
     "bestSeller": false
   },
   {
@@ -1023,17 +1001,6 @@
     "bestSeller": false
   },
   {
-    "id": "2525",
-    "name": "Lanterna Tática LED 6.000K Branca Fria + COB 6.000K Branca Fria Recarregável Kian",
-    "reference": "18648",
-    "description": "Equipamento portátil e compacto que emite luz concentrada e funciona com efeito de luz estroboscópia (luz pisca-alerta) e foco ajustável. Possibilita o carregamento em qualquer porta USB disponível, não sendo necessário se preocupar em comprar pilhas ou baterias novas.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lanterna-tatica-led-6-000k-branca-fria---cob-6-000k-branca-fria-recarregavel-kian-18648/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169993/Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian.png?v=638267537281600000",
-    "imageAlt": "Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian",
-    "bestSeller": false
-  },
-  {
     "id": "2523",
     "name": "Lanterna Tática LED UV + COB 6.000K Branca Fria Recarregável Kian",
     "reference": "18647",
@@ -1075,17 +1042,6 @@
     "link": "https://www.lojakian.com.br/fita-led-2-metros-6-000k-branca-fria-ip44-2835-s-fonte-12v-kian-16134/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169434/Fita-Led-2-metros-6-000K-Branca-Fria-IP44-2835-S-Fonte-12V-Kian.png?v=638260964652770000",
     "imageAlt": "Fita-Led-2-metros-6-000K-Branca-Fria-IP44-2835-S-Fonte-12V-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "1386",
-    "name": "Fita Led 2 metros 3.000K Branca Quente IP44 2835 S/Fonte 12V Kian",
-    "reference": "16133",
-    "description": "Disponíveis nas temperaturas de cor branca morna (3.000K) e branca fria (6.000K), elas são perfeitas para iluminar sancas do teto, prateleiras, escadas, estantes, cabeceiras de cama, entre outros ambientes. Contam também com um revestimento impermeável que permite a utilização em ambientes externos.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/fita-led-2-metros-3-000k-branca-quente-ip44-2835-s-fonte-12v-kian-16133/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169432/Fita-Led-2-metros-3-000K-Branca-Quente-IP44-2835-S-Fonte-12V-Kian.png?v=638260964436100000",
-    "imageAlt": "Fita-Led-2-metros-3-000K-Branca-Quente-IP44-2835-S-Fonte-12V-Kian",
     "bestSeller": false
   },
   {
@@ -1144,17 +1100,6 @@
     "bestSeller": false
   },
   {
-    "id": "5641",
-    "name": "Dobradiça Galvanizada Pino Reversível 1.1/2\"x1' com 3 unidades",
-    "reference": "13451",
-    "description": "A Dobradiça Galvanizada Pino Reversível 1.1/2\" x 1\" é a solução ideal para quem busca praticidade, resistência e acabamento de qualidade em projetos de móveis, portas leves, caixas, armários e pequenas estruturas. Fabricada em aço com acabamento galvanizado, oferece maior proteção contra corrosão e desgaste, garantindo durabilidade e excelente desempenho no uso diário.<br><br>O modelo conta com pino reversível, permitindo maior versatilidade na instalação e adaptação a diferentes tipos de abertura. O kit acompanha 3 unidades, proporcionando melhor custo-benefício para montagens, reparos e manutenções.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/dobradica-galvanizada-pino-reversivel-1-1-2-x1--com-3-unidades-13451/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172783/Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades.png?v=639160235086930000",
-    "imageAlt": "Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades",
-    "bestSeller": false
-  },
-  {
     "id": "4655",
     "name": "Arruela Lisa Galvanizada 3/8 Com 1KG",
     "reference": "13511",
@@ -1174,6 +1119,17 @@
     "link": "https://www.lojakian.com.br/esticador-gancho-olhal-para-cabo-de-aco-1-4--com-25-unidades-13436/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172240/Esticador-Gancho-Olhal-Para-Cabo-De-Aco-1-4--Com-25-Unidades.png?v=639059834434230000",
     "imageAlt": "Esticador-Gancho-Olhal-Para-Cabo-De-Aco-1-4--Com-25-Unidades",
+    "bestSeller": false
+  },
+  {
+    "id": "4508",
+    "name": "Jogo De Serra Copo 2\" Com 7 Peças",
+    "reference": "12413",
+    "description": "O jogo de serra copo com 7 peças é ideal para perfurações precisas em madeira, MDF, plástico e materiais similares. O conjunto inclui serras copo nos diâmetros de 26, 32, 38, 45, 50, 56 e 63 mm, oferecendo versatilidade, bom acabamento e eficiência para uso doméstico ou profissional.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/jogo-de-serra-copo-2--com-7-pecas-12413/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172195/Jogo-De-Serra-Copo-2--Com-7-Pecas.png?v=639058094120730000",
+    "imageAlt": "Jogo-De-Serra-Copo-2--Com-7-Pecas",
     "bestSeller": false
   },
   {
@@ -1364,6 +1320,17 @@
     "bestSeller": false
   },
   {
+    "id": "1386",
+    "name": "Fita Led 2 metros 3.000K Branca Quente IP44 2835 S/Fonte 12V Kian",
+    "reference": "16133",
+    "description": "Disponíveis nas temperaturas de cor branca morna (3.000K) e branca fria (6.000K), elas são perfeitas para iluminar sancas do teto, prateleiras, escadas, estantes, cabeceiras de cama, entre outros ambientes. Contam também com um revestimento impermeável que permite a utilização em ambientes externos.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/fita-led-2-metros-3-000k-branca-quente-ip44-2835-s-fonte-12v-kian-16133/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169432/Fita-Led-2-metros-3-000K-Branca-Quente-IP44-2835-S-Fonte-12V-Kian.png?v=638260964436100000",
+    "imageAlt": "Fita-Led-2-metros-3-000K-Branca-Quente-IP44-2835-S-Fonte-12V-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "1206",
     "name": "Arandela Led Wall Light Branca 3W 6.500K Branca Fria Bivolt Kian",
     "reference": "12823",
@@ -1430,6 +1397,17 @@
     "bestSeller": false
   },
   {
+    "id": "5641",
+    "name": "Dobradiça Galvanizada Pino Reversível 1.1/2\"x1' com 3 unidades",
+    "reference": "13451",
+    "description": "A Dobradiça Galvanizada Pino Reversível 1.1/2\" x 1\" é a solução ideal para quem busca praticidade, resistência e acabamento de qualidade em projetos de móveis, portas leves, caixas, armários e pequenas estruturas. Fabricada em aço com acabamento galvanizado, oferece maior proteção contra corrosão e desgaste, garantindo durabilidade e excelente desempenho no uso diário.<br><br>O modelo conta com pino reversível, permitindo maior versatilidade na instalação e adaptação a diferentes tipos de abertura. O kit acompanha 3 unidades, proporcionando melhor custo-benefício para montagens, reparos e manutenções.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/dobradica-galvanizada-pino-reversivel-1-1-2-x1--com-3-unidades-13451/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172783/Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades.png?v=639160235086930000",
+    "imageAlt": "Dobradica-Galvanizada-Pino-Reversivel-1-1-2-x1--com-3-unidades",
+    "bestSeller": false
+  },
+  {
     "id": "5186",
     "name": "Cantoneira Mão Francesa Branca Para Trilho 25cm",
     "reference": "20609",
@@ -1438,17 +1416,6 @@
     "link": "https://www.lojakian.com.br/cantoneira-mao-francesa-branca-para-trilho-25cm-20609/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172536/Cantoneira-Mao-Francesa-Branca-Para-Trilho-25cm.png?v=639083140116500000",
     "imageAlt": "Cantoneira-Mao-Francesa-Branca-Para-Trilho-25cm",
-    "bestSeller": false
-  },
-  {
-    "id": "4508",
-    "name": "Jogo De Serra Copo 2\" Com 7 Peças",
-    "reference": "12413",
-    "description": "O jogo de serra copo com 7 peças é ideal para perfurações precisas em madeira, MDF, plástico e materiais similares. O conjunto inclui serras copo nos diâmetros de 26, 32, 38, 45, 50, 56 e 63 mm, oferecendo versatilidade, bom acabamento e eficiência para uso doméstico ou profissional.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/jogo-de-serra-copo-2--com-7-pecas-12413/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172195/Jogo-De-Serra-Copo-2--Com-7-Pecas.png?v=639058094120730000",
-    "imageAlt": "Jogo-De-Serra-Copo-2--Com-7-Pecas",
     "bestSeller": false
   },
   {
@@ -1471,6 +1438,17 @@
     "link": "https://www.lojakian.com.br/lampada-incadescente-chupeta-vermelha-7w-base-e14-220v-kian---cx-25-6101/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167802/Lampada-Incadescente-Chupeta-Vermelha-7W-Base-E14-220V-Kian---CX-25.png?v=638260869046100000",
     "imageAlt": "Lampada-Incadescente-Chupeta-Vermelha-7W-Base-E14-220V-Kian---CX-25",
+    "bestSeller": false
+  },
+  {
+    "id": "5182",
+    "name": "Cantoneira Mão Francesa Branca Para Trilho 20cm",
+    "reference": "20608",
+    "description": "A Cantoneira Mão Francesa Branca para Trilho 20cm é ideal para sustentar prateleiras leves e médias com segurança e praticidade. Fabricada em aço resistente com acabamento branco, garante durabilidade e firmeza na fixação. Compatível com trilhos padrão, permite fácil instalação e ajuste de altura, sendo perfeita para organizar ambientes residenciais, comerciais e escritórios com acabamento discreto e elegante.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/cantoneira-mao-francesa-branca-para-trilho-20cm-20608/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172535/Cantoneira-Mao-Francesa-Branca-Para-Trilho-20cm.png?v=639083139843470000",
+    "imageAlt": "Cantoneira-Mao-Francesa-Branca-Para-Trilho-20cm",
     "bestSeller": false
   },
   {
@@ -1804,14 +1782,14 @@
     "bestSeller": false
   },
   {
-    "id": "4013",
-    "name": "Bandeja Para Pintura 17cm",
-    "reference": "14105",
-    "description": "A bandeja para pintura 17 cm é o acessório ideal para quem busca agilidade, praticidade e organização em trabalhos de pintura. Desenvolvida para uso com rolos de até 17 cm, ela possui frisos removedores do excesso de tinta, garantindo aplicação uniforme e acabamento profissional.<br>Fabricado em polipropileno, a bandeja é leve, durável e fácil de limpar, sendo perfeita para pinturas residenciais, reformas, manutenção e trabalhos profissionais. Sua estrutura estável evita desperdício e facilita o manuseio da tinta durante o uso.<br>Indispensável para pintores, profissionais de obra e quem deseja pintar paredes, portas, móveis ou superfícies diversas com mais eficiência.<br>",
+    "id": "4062",
+    "name": "Capa Para Volante Preto",
+    "reference": "24112",
+    "description": "A capa para volante preta é ideal para quem busca conforto, aderência e proteção no dia a dia. Fabricada em polímeros, melhora o controle da direção, evita o desgaste natural do volante e oferece uma pegada mais segura durante a condução.<br>Com design preto clássico, combina perfeitamente com qualquer interior automotivo, deixando o carro mais elegante e moderno. Fácil de instalar, adapta-se à maioria dos volantes graças ao encaixe firme e flexível.<br>Perfeita para quem deseja estilo, segurança e maior durabilidade no uso diário do veículo.<br>",
     "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/bandeja-para-pintura-17cm-14105/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171788/Bandeja-Para-Pintura-17cm.png?v=638990928495700000",
-    "imageAlt": "Bandeja-Para-Pintura-17cm",
+    "link": "https://www.lojakian.com.br/capa-para-volante-preto-24112/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171813/Capa-Para-Volante-Preto.png?v=638991741979130000",
+    "imageAlt": "Capa-Para-Volante-Preto",
     "bestSeller": false
   },
   {
@@ -2285,6 +2263,17 @@
     "link": "https://www.lojakian.com.br/processador-de-alimentos-turbo-vermelho-220v-350w-kian-24230/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172045/Processador-de-Alimentos-Turbo-Vermelho-220V-350W-Kian.png?v=639038215023970000",
     "imageAlt": "Processador-de-Alimentos-Turbo-Vermelho-220V-350W-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "2881",
+    "name": "Mini Luminária LED USB 3.000K Branca Quente Touch Kian",
+    "reference": "24137",
+    "description": "Uma opção prática e versátil para iluminar ambientes de forma sutil. Ela é conectada diretamente à porta USB do computador ou carregador de celular. Seu design compacto e elegante permite que seja facilmente transportada para qualquer lugar, sendo uma ótima opção para quem precisa de uma fonte de luz portátil.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/mini-luminaria-led-usb-3-000k-branca-quente-touch-kian-24137/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170591/Mini-Luminaria-LED-USB-3-000K-Branca-Quente-Touch-Kian.png?v=638539871362800000",
+    "imageAlt": "Mini-Luminaria-LED-USB-3-000K-Branca-Quente-Touch-Kian",
     "bestSeller": false
   },
   {
@@ -2871,17 +2860,6 @@
     "bestSeller": false
   },
   {
-    "id": "614",
-    "name": "Lâmpada Eletrônica T2 864 20W Base E27 220V Kian - CX/10",
-    "reference": "5420",
-    "description": "Caixa com 10 unidades.<br>Modelo aprovado pelos consumidores, que contribui para uma maior economia de energia, em relação as incandescentes quando utilizadas por longos períodos de tempo nos ambientes.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lampada-eletronica-t2-864-20w-base-e27-220v-kian---cx-10-5420/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167680/Lampada-Eletronica-T2-864-20W-Base-E27-220V-Kian---CX-10.png?v=638260860082500000",
-    "imageAlt": "Lampada-Eletronica-T2-864-20W-Base-E27-220V-Kian---CX-10",
-    "bestSeller": false
-  },
-  {
     "id": "612",
     "name": "Lâmpada Eletrônica T2 864 15W Base E27 220V Kian - CX/10",
     "reference": "5418",
@@ -2926,6 +2904,17 @@
     "bestSeller": false
   },
   {
+    "id": "588",
+    "name": "Lâmpada Halógena PAR20 50W Luz Vermelha 127V Kian",
+    "reference": "4762",
+    "description": "A Halógena PAR ganhou espaço entre os amantes da decoração por proporcionar iluminação direcionada e na medida certa, trazendo sofisticação e potencializando a beleza de itens decorativos de uma casa ou produtos à venda em um estabelecimento comercial. Mais econômica e com maior durabilidade, quando comparada às Incandescentes, é a opção perfeita para iluminação de destaque em ambientes comerciais e residenciais.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/lampada-halogena-par20-50w-luz-vermelha-127v-kian-4762/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167625/Lampada-Halogena-PAR20-50W-Luz-Vermelha-127V-Kian.jpg?v=638260855655170000",
+    "imageAlt": "Lampada-Halogena-PAR20-50W-Luz-Vermelha-127V-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "586",
     "name": "Lâmpada Halógena PAR20 50W Luz Azul 220V Kian",
     "reference": "4756",
@@ -2945,17 +2934,6 @@
     "link": "https://www.lojakian.com.br/lampada-incandescente-vela-leitosa-25w-base-e27-220v-kian---cx-10-4733/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167590/Lampada-Incandescente-Vela-Leitosa-25W-Base-E27-220V-Kian---CX-10.png?v=638260853023000000",
     "imageAlt": "Lampada-Incandescente-Vela-Leitosa-25W-Base-E27-220V-Kian---CX-10",
-    "bestSeller": false
-  },
-  {
-    "id": "564",
-    "name": "Lâmpada Incandescente Vela Clara 25W Base E27 220V Kian - CX/10",
-    "reference": "4731",
-    "description": "Caixa com 10 unidades.<br>Com design clássico no formato Vela, a lâmpada é perfeita para dar um toque especial e elegante na decoração de ambientes residenciais e comerciais que prezam por sofisticação e atenção aos detalhes. Indicada para serem usadas em lustres e pendentes trazem um ar retrô para o ambiente.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lampada-incandescente-vela-clara-25w-base-e27-220v-kian---cx-10-4731/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167583/Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10.png?v=638260852555400000",
-    "imageAlt": "Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10",
     "bestSeller": false
   },
   {
@@ -3066,17 +3044,6 @@
     "link": "https://www.lojakian.com.br/painel-led-sobrepor-36w-120x15cm-4-000k-branca-neutra-caixa-alta-kian-19495/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169934/Painel-Led-Sobrepor-36W-120x15cm-4-000k-Branca-Neutra-Caixa-Alta-Kian.png?v=638261004168670000",
     "imageAlt": "Painel-Led-Sobrepor-36W-120x15cm-4-000k-Branca-Neutra-Caixa-Alta-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "3613",
-    "name": "Luminária Led Painel Recuado Quadrada Embutir 24W 6.000K Branca Fria Bivolt Kian",
-    "reference": "27391",
-    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-embutir-24w-6-000k-branca-fria-bivolt-kian-27391/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171583/Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-6-000K-Branca-Fria-Bivolt-Kian.png?v=638773959199700000",
-    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-6-000K-Branca-Fria-Bivolt-Kian",
     "bestSeller": false
   },
   {
@@ -4334,6 +4301,17 @@
     "bestSeller": false
   },
   {
+    "id": "3613",
+    "name": "Luminária Led Painel Recuado Quadrada Embutir 24W 6.000K Branca Fria Bivolt Kian",
+    "reference": "27391",
+    "description": "O painel de embutir recuado possui um recuo anti-ofuscante, que proporciona mais conforto visual e um design sofisticado para o seu ambiente. Seu formato discreto e elegante garante uma iluminação uniforme e agradável, sendo a escolha ideal para quem busca sofisticação e funcionalidade. Fácil de instalar, é perfeito para projetos de iluminação clean e eficientes.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-embutir-24w-6-000k-branca-fria-bivolt-kian-27391/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171583/Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-6-000K-Branca-Fria-Bivolt-Kian.png?v=638773959199700000",
+    "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-6-000K-Branca-Fria-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "3609",
     "name": "Luminária Led Painel Recuado Quadrada Embutir 18W 6.000K Branca Fria Bivolt Kian",
     "reference": "27389",
@@ -5104,6 +5082,17 @@
     "bestSeller": false
   },
   {
+    "id": "614",
+    "name": "Lâmpada Eletrônica T2 864 20W Base E27 220V Kian - CX/10",
+    "reference": "5420",
+    "description": "Caixa com 10 unidades.<br>Modelo aprovado pelos consumidores, que contribui para uma maior economia de energia, em relação as incandescentes quando utilizadas por longos períodos de tempo nos ambientes.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/lampada-eletronica-t2-864-20w-base-e27-220v-kian---cx-10-5420/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167680/Lampada-Eletronica-T2-864-20W-Base-E27-220V-Kian---CX-10.png?v=638260860082500000",
+    "imageAlt": "Lampada-Eletronica-T2-864-20W-Base-E27-220V-Kian---CX-10",
+    "bestSeller": false
+  },
+  {
     "id": "582",
     "name": "Lâmpada Halógena PAR38 100W Luz Amarela 220V Kian",
     "reference": "4750",
@@ -5112,6 +5101,17 @@
     "link": "https://www.lojakian.com.br/lampada-halogena-par38-100w-luz-amarela-220v-kian-4750/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167615/Lampada-Halogena-PAR38-100W-Luz-Amarela-220V-Kian.jpg?v=638260854922900000",
     "imageAlt": "Lampada-Halogena-PAR38-100W-Luz-Amarela-220V-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "564",
+    "name": "Lâmpada Incandescente Vela Clara 25W Base E27 220V Kian - CX/10",
+    "reference": "4731",
+    "description": "Caixa com 10 unidades.<br>Com design clássico no formato Vela, a lâmpada é perfeita para dar um toque especial e elegante na decoração de ambientes residenciais e comerciais que prezam por sofisticação e atenção aos detalhes. Indicada para serem usadas em lustres e pendentes trazem um ar retrô para o ambiente.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/lampada-incandescente-vela-clara-25w-base-e27-220v-kian---cx-10-4731/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167583/Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10.png?v=638260852555400000",
+    "imageAlt": "Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10",
     "bestSeller": false
   },
   {
