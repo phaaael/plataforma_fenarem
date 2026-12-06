@@ -143,17 +143,6 @@
     "bestSeller": true
   },
   {
-    "id": "4445",
-    "name": "CORREDIÇA TELESCÓPICA 30MM 300MM 12\" ZINCADA C/2 UND",
-    "reference": "14653",
-    "description": "A Corrediça Telescópica 30mm 300mm (12\") Zincada garante deslizamento suave, resistente e silencioso para gavetas de móveis residenciais, corporativos e planejados. Com três estágios de extensão, oferece abertura total e maior praticidade no acesso ao conteúdo da gaveta.<br>Produzida em aço carbono com acabamento zincado, a peça é resistente à corrosão e ao desgaste, aumentando a durabilidade mesmo em ambientes sujeitos à umidade. Ideal para quem busca estabilidade, segurança e excelente performance na movimentação das gavetas.<br>O kit acompanha 2 unidades (par completo), pronto para instalação.<br>Indicado para: móveis de cozinha, escritórios, armários, cômodas, racks, gaveteiros e mobiliário planejado.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/corredica-telescopica-30mm-300mm-12--zincada-c--2-und-14653/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172178/CORREDICA-TELESCOPICA-30MM-300MM-12--ZINCADA-C--2-UND.png?v=639057405340830000",
-    "imageAlt": "CORREDICA-TELESCOPICA-30MM-300MM-12--ZINCADA-C--2-UND",
-    "bestSeller": true
-  },
-  {
     "id": "4407",
     "name": "Pano Microfibra Uso Geral 35X35cm c/ 3",
     "reference": "14949",
@@ -242,28 +231,6 @@
     "bestSeller": true
   },
   {
-    "id": "1487",
-    "name": "Dimmer Bivolt Branco Kian",
-    "reference": "13257",
-    "description": "Ambientes versáteis merecem uma iluminação que acompanhem sua proposta. O Dimmer Kian surge como uma alternativa prática e eficiente para controlar a luminosidade de uma lâmpada no ambiente. O variador de intensidade luminosa é compatível com todas as lâmpadas incandescentes, halógenas e a linha LED Dimerizável Kian.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/dimmer-bivolt-branco-kian-13257/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169063/Dimmer-Bivolt-Branco-Kian.jpg?v=638260942133500000",
-    "imageAlt": "Dimmer-Bivolt-Branco-Kian",
-    "bestSeller": true
-  },
-  {
-    "id": "1135",
-    "name": "Spot Embutir Redondo P/Lâmpada PAR30 Kian",
-    "reference": "11795",
-    "description": "Possibilita uma rápida instalação para lâmpadas direcionais. Estes acessórios estão disponíveis nos modelos redondo e quadrado e contam com diversos tamanhos, garantindo inúmeras possibilidades de aplicação.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/spot-embutir-redondo-p-lampada-par30-kian-11795/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/168870/Spot-Embutir-Redondo-P-Lampada-PAR30-Kian.png?v=638260931976100000",
-    "imageAlt": "Spot-Embutir-Redondo-P-Lampada-PAR30-Kian",
-    "bestSeller": true
-  },
-  {
     "id": "5452",
     "name": "Engate Rápido Com Passagem Livre 1/2",
     "reference": "13363",
@@ -272,7 +239,7 @@
     "link": "https://www.lojakian.com.br/engate-rapido-com-passagem-livre-1-2-13363/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172671/Engate-Rapido-Com-Passagem-Livre-1-2.png?v=639089217942070000",
     "imageAlt": "Engate-Rapido-Com-Passagem-Livre-1-2",
-    "bestSeller": false
+    "bestSeller": true
   },
   {
     "id": "5288",
@@ -283,7 +250,7 @@
     "link": "https://www.lojakian.com.br/rolo-adesivo-tira-pelos-horizontal--30-folhas-22961/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172566/Rolo-Adesivo-Tira-Pelos-Horizontal--30-Folhas.jpg?v=639083181959400000",
     "imageAlt": "Rolo-Adesivo-Tira-Pelos-Horizontal--30-Folhas",
-    "bestSeller": false
+    "bestSeller": true
   },
   {
     "id": "4771",
@@ -294,7 +261,7 @@
     "link": "https://www.lojakian.com.br/tesoura-poda-galho-24--24048/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172655/Tesoura-Poda-Galho-24-.png?v=639086820717600000",
     "imageAlt": "Tesoura-Poda-Galho-24-",
-    "bestSeller": false
+    "bestSeller": true
   },
   {
     "id": "4559",
@@ -418,6 +385,28 @@
     "bestSeller": false
   },
   {
+    "id": "1487",
+    "name": "Dimmer Bivolt Branco Kian",
+    "reference": "13257",
+    "description": "Ambientes versáteis merecem uma iluminação que acompanhem sua proposta. O Dimmer Kian surge como uma alternativa prática e eficiente para controlar a luminosidade de uma lâmpada no ambiente. O variador de intensidade luminosa é compatível com todas as lâmpadas incandescentes, halógenas e a linha LED Dimerizável Kian.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/dimmer-bivolt-branco-kian-13257/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169063/Dimmer-Bivolt-Branco-Kian.jpg?v=638260942133500000",
+    "imageAlt": "Dimmer-Bivolt-Branco-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "1135",
+    "name": "Spot Embutir Redondo P/Lâmpada PAR30 Kian",
+    "reference": "11795",
+    "description": "Possibilita uma rápida instalação para lâmpadas direcionais. Estes acessórios estão disponíveis nos modelos redondo e quadrado e contam com diversos tamanhos, garantindo inúmeras possibilidades de aplicação.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/spot-embutir-redondo-p-lampada-par30-kian-11795/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/168870/Spot-Embutir-Redondo-P-Lampada-PAR30-Kian.png?v=638260931976100000",
+    "imageAlt": "Spot-Embutir-Redondo-P-Lampada-PAR30-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "970",
     "name": "Lâmpada Led MR16 4W Azul Base GU10 Bivolt Kian",
     "reference": "10653",
@@ -459,6 +448,17 @@
     "link": "https://www.lojakian.com.br/corredica-telescopica-30mm-450mm-18--zincada-c--2-unidades-14656/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172176/Corredica-Telescopica-30mm-450mm-18--Zincada-c--2-unidades.png?v=639057399746870000",
     "imageAlt": "Corredica-Telescopica-30mm-450mm-18--Zincada-c--2-unidades",
+    "bestSeller": false
+  },
+  {
+    "id": "4445",
+    "name": "CORREDIÇA TELESCÓPICA 30MM 300MM 12\" ZINCADA C/2 UND",
+    "reference": "14653",
+    "description": "A Corrediça Telescópica 30mm 300mm (12\") Zincada garante deslizamento suave, resistente e silencioso para gavetas de móveis residenciais, corporativos e planejados. Com três estágios de extensão, oferece abertura total e maior praticidade no acesso ao conteúdo da gaveta.<br>Produzida em aço carbono com acabamento zincado, a peça é resistente à corrosão e ao desgaste, aumentando a durabilidade mesmo em ambientes sujeitos à umidade. Ideal para quem busca estabilidade, segurança e excelente performance na movimentação das gavetas.<br>O kit acompanha 2 unidades (par completo), pronto para instalação.<br>Indicado para: móveis de cozinha, escritórios, armários, cômodas, racks, gaveteiros e mobiliário planejado.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/corredica-telescopica-30mm-300mm-12--zincada-c--2-und-14653/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172178/CORREDICA-TELESCOPICA-30MM-300MM-12--ZINCADA-C--2-UND.png?v=639057405340830000",
+    "imageAlt": "CORREDICA-TELESCOPICA-30MM-300MM-12--ZINCADA-C--2-UND",
     "bestSeller": false
   },
   {
@@ -946,17 +946,6 @@
     "bestSeller": false
   },
   {
-    "id": "3863",
-    "name": "Grampo Para Cabo de Aço 5/16\" Saco c/ 50",
-    "reference": "13433",
-    "description": "O Grampo para cabo de aço é essencial para fixar, unir e travar cabos de aço em aplicações industriais, estruturais e de uso geral, corpo fabricado em aço carbono com acabamento galvanizado, garante firmeza, durabilidade e segurança máxima nas montagens. Corpo reforçado com arco em formato “U”, porcas e sela que garantem aperto firme e confiável, ideal para laçar, prender e finalizar cabos de aço, indicado para construções, içamentos, amarrações e instalações diversas.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/grampo-para-cabo-de-aco-5-16--saco-c--50-13433/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171732/Grampo-Para-Cabo-de-Aco-5-16--Saco-c--50.png?v=638987419434070000",
-    "imageAlt": "Grampo-Para-Cabo-de-Aco-5-16--Saco-c--50",
-    "bestSeller": false
-  },
-  {
     "id": "3055",
     "name": "Lâmpada LED Globe 30W 4.000K Branca Neutra Bivolt E27 Kian Cx/10",
     "reference": "24351",
@@ -1430,6 +1419,17 @@
     "bestSeller": false
   },
   {
+    "id": "3561",
+    "name": "Projetor LED Solar Sensor 50W 6.500K Branca Fria Bivolt Kian",
+    "reference": "27229",
+    "description": "Solução sustentável e econômica para iluminação de ambientes externos. Ele recarrega durante o dia e ilumina à noite, permitindo a projeção de luz durante a noite. O projetor solar é fácil de instalar e pode ser usado em jardins, áreas de lazer, entradas de garagem e outros locais que precisam de iluminação noturna.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/projetor-led-solar-sensor-50w-6-500k-branca-fria-bivolt-kian-27229/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171551/Projetor-LED-Solar-Sensor-50W-6-500K-Branca-Fria-Bivolt-Kian.png?v=638772915296030000",
+    "imageAlt": "Projetor-LED-Solar-Sensor-50W-6-500K-Branca-Fria-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "685",
     "name": "Lâmpada Incadescente Chupeta Vermelha 7W Base E14 220V Kian - CX/25",
     "reference": "6101",
@@ -1793,6 +1793,17 @@
     "bestSeller": false
   },
   {
+    "id": "3863",
+    "name": "Grampo Para Cabo de Aço 5/16\" Saco c/ 50",
+    "reference": "13433",
+    "description": "O Grampo para cabo de aço é essencial para fixar, unir e travar cabos de aço em aplicações industriais, estruturais e de uso geral, corpo fabricado em aço carbono com acabamento galvanizado, garante firmeza, durabilidade e segurança máxima nas montagens. Corpo reforçado com arco em formato “U”, porcas e sela que garantem aperto firme e confiável, ideal para laçar, prender e finalizar cabos de aço, indicado para construções, içamentos, amarrações e instalações diversas.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/grampo-para-cabo-de-aco-5-16--saco-c--50-13433/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171732/Grampo-Para-Cabo-de-Aco-5-16--Saco-c--50.png?v=638987419434070000",
+    "imageAlt": "Grampo-Para-Cabo-de-Aco-5-16--Saco-c--50",
+    "bestSeller": false
+  },
+  {
     "id": "3861",
     "name": "Grampo Para Cabo de Aço 7/8\" Saco c/ 10",
     "reference": "13431",
@@ -2142,17 +2153,6 @@
     "link": "https://www.lojakian.com.br/arandela-led-leitura-branca-3w-3-000k-branca-quente-bivolt-kian-27407/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171553/Arandela-Led-Leitura-Branca-3W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773011205670000",
     "imageAlt": "Arandela-Led-Leitura-Branca-3W-3-000K-Branca-Quente-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "3561",
-    "name": "Projetor LED Solar Sensor 50W 6.500K Branca Fria Bivolt Kian",
-    "reference": "27229",
-    "description": "Solução sustentável e econômica para iluminação de ambientes externos. Ele recarrega durante o dia e ilumina à noite, permitindo a projeção de luz durante a noite. O projetor solar é fácil de instalar e pode ser usado em jardins, áreas de lazer, entradas de garagem e outros locais que precisam de iluminação noturna.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/projetor-led-solar-sensor-50w-6-500k-branca-fria-bivolt-kian-27229/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171551/Projetor-LED-Solar-Sensor-50W-6-500K-Branca-Fria-Bivolt-Kian.png?v=638772915296030000",
-    "imageAlt": "Projetor-LED-Solar-Sensor-50W-6-500K-Branca-Fria-Bivolt-Kian",
     "bestSeller": false
   },
   {
@@ -3102,17 +3102,6 @@
     "bestSeller": false
   },
   {
-    "id": "4413",
-    "name": "Pano Multiuso Azul NT 50X30cm PCT C/10un",
-    "reference": "21801",
-    "description": "O Pano Multiuso Azul NT 50x30cm em pacote com 10 unidades é indicado para limpeza eficiente e segura em ambientes que exigem alto padrão de higiene.<br>Fabricado em tecido não tecido (NT), oferece excelente absorção de líquidos e sujeiras, sendo prático, resistente e descartável.<br><br><br>Ideal para uso em indústrias, cozinhas industriais, restaurantes, clínicas, hospitais, laboratórios, oficinas e empresas de limpeza, contribuindo para maior controle de contaminação e agilidade no dia a dia.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pano-multiuso-azul-nt-50x30cm-pct-c-10un-21801/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172023/Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un.png?v=639035673030900000",
-    "imageAlt": "Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un",
-    "bestSeller": false
-  },
-  {
     "id": "5643",
     "name": "Cantoneira Mão Francesa Preta Para Trilho 30cm",
     "reference": "20385",
@@ -3583,6 +3572,17 @@
     "link": "https://www.lojakian.com.br/alicate-crimpador-de-rede-e-telefonia-6p-8p-14535/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172113/Alicate-Crimpador-de-Rede-e-Telefonia-6P-8P.png?v=639053761406630000",
     "imageAlt": "Alicate-Crimpador-de-Rede-e-Telefonia-6P-8P",
+    "bestSeller": false
+  },
+  {
+    "id": "4413",
+    "name": "Pano Multiuso Azul NT 50X30cm PCT C/10un",
+    "reference": "21801",
+    "description": "O Pano Multiuso Azul NT 50x30cm em pacote com 10 unidades é indicado para limpeza eficiente e segura em ambientes que exigem alto padrão de higiene.<br>Fabricado em tecido não tecido (NT), oferece excelente absorção de líquidos e sujeiras, sendo prático, resistente e descartável.<br><br><br>Ideal para uso em indústrias, cozinhas industriais, restaurantes, clínicas, hospitais, laboratórios, oficinas e empresas de limpeza, contribuindo para maior controle de contaminação e agilidade no dia a dia.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pano-multiuso-azul-nt-50x30cm-pct-c-10un-21801/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172023/Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un.png?v=639035673030900000",
+    "imageAlt": "Pano-Multiuso-Azul-NT-50X30cm-PCT-C-10un",
     "bestSeller": false
   },
   {
