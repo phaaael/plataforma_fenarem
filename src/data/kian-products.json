@@ -99,17 +99,6 @@
     "bestSeller": true
   },
   {
-    "id": "5156",
-    "name": "Pregador de Plástico Pack com 12 unidades",
-    "reference": "14947",
-    "description": "O Pregador de Plástico Pack com 12 Unidades é ideal para fixar roupas no varal com segurança e praticidade. Produzido em plástico resistente, oferece boa durabilidade e pressão firme, evitando que as peças caiam ou escorreguem. Leve, fácil de manusear e resistente ao uso diário, é perfeito para lavanderias domésticas e uso externo. Essencial para manter suas roupas bem presas durante a secagem.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pregador-de-plastico-pack-com-12-unidades-14947/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172497/Pregador-de-Plastico-Pack-com-12-unidades.png?v=639083110148800000",
-    "imageAlt": "Pregador-de-Plastico-Pack-com-12-unidades",
-    "bestSeller": true
-  },
-  {
     "id": "4787",
     "name": "Luminária Led Painel BKL Redonda Sobrepor Branca 12W 6.000K Branca Fria Bivolt Kian",
     "reference": "24636",
@@ -198,17 +187,6 @@
     "bestSeller": true
   },
   {
-    "id": "3395",
-    "name": "Luminária Led Painel BKL Redonda Embutir Branca 12W 6.000K Branca Fria Bivolt Kian",
-    "reference": "24614",
-    "description": "O melhor da tecnologia LED Backlight para proporcionar uma iluminação mais uniforme, com melhor desempenho e eficiência luminosa.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/luminaria-led-painel-bkl-quadrada-embutir-branca-12w-3-000k-branca-quente-bivolt-kian-24614/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171433/Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-12W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638732610966430000",
-    "imageAlt": "Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-12W-3-000K-Branca-Quente-Bivolt-Kian",
-    "bestSeller": true
-  },
-  {
     "id": "3383",
     "name": "Luminária Led Painel BKL Quadrada Embutir Branca 12W 6.000K Branca Fria Bivolt Kian",
     "reference": "24606",
@@ -264,6 +242,17 @@
     "bestSeller": true
   },
   {
+    "id": "5156",
+    "name": "Pregador de Plástico Pack com 12 unidades",
+    "reference": "14947",
+    "description": "O Pregador de Plástico Pack com 12 Unidades é ideal para fixar roupas no varal com segurança e praticidade. Produzido em plástico resistente, oferece boa durabilidade e pressão firme, evitando que as peças caiam ou escorreguem. Leve, fácil de manusear e resistente ao uso diário, é perfeito para lavanderias domésticas e uso externo. Essencial para manter suas roupas bem presas durante a secagem.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pregador-de-plastico-pack-com-12-unidades-14947/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172497/Pregador-de-Plastico-Pack-com-12-unidades.png?v=639083110148800000",
+    "imageAlt": "Pregador-de-Plastico-Pack-com-12-unidades",
+    "bestSeller": true
+  },
+  {
     "id": "4771",
     "name": "Tesoura Poda Galho 24\"",
     "reference": "24048",
@@ -272,7 +261,7 @@
     "link": "https://www.lojakian.com.br/tesoura-poda-galho-24--24048/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172655/Tesoura-Poda-Galho-24-.png?v=639086820717600000",
     "imageAlt": "Tesoura-Poda-Galho-24-",
-    "bestSeller": false
+    "bestSeller": true
   },
   {
     "id": "4559",
@@ -407,6 +396,17 @@
     "bestSeller": false
   },
   {
+    "id": "3395",
+    "name": "Luminária Led Painel BKL Redonda Embutir Branca 12W 6.000K Branca Fria Bivolt Kian",
+    "reference": "24614",
+    "description": "O melhor da tecnologia LED Backlight para proporcionar uma iluminação mais uniforme, com melhor desempenho e eficiência luminosa.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/luminaria-led-painel-bkl-quadrada-embutir-branca-12w-3-000k-branca-quente-bivolt-kian-24614/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171433/Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-12W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638732610966430000",
+    "imageAlt": "Luminaria-Led-Painel-BKL-Quadrada-Embutir-Branca-12W-3-000K-Branca-Quente-Bivolt-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "1487",
     "name": "Dimmer Bivolt Branco Kian",
     "reference": "13257",
@@ -437,17 +437,6 @@
     "link": "https://www.lojakian.com.br/lampada-led-mr16-4w-azul-base-gu10-bivolt-kian-10653/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170531/Lampada-Led-MR16-4W-Azul-Base-GU10-Bivolt-Kian.png?v=638518904089570000",
     "imageAlt": "Lampada-Led-MR16-4W-Azul-Base-GU10-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "5201",
-    "name": "Tapate Para Banheiro Antideslizante de Microfibra Bolinha Branco",
-    "reference": "22695",
-    "description": "O Tapete para Banheiro Antideslizante de Microfibra Bolinha Branco é ideal para garantir conforto, segurança e higiene no banheiro. Produzido em microfibra macia e absorvente, oferece toque agradável e rápida secagem. Com base antiderrapante, evita escorregões, proporcionando segurança ao pisar. Seu design com bolinhas e acabamento branco combina com qualquer decoração, deixando o ambiente organizado e elegante.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/tapate-para-banheiro-antideslizante-de-microfibra-bolinha-branco-22695/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172555/Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco.png?v=639083170398400000",
-    "imageAlt": "Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco",
     "bestSeller": false
   },
   {
@@ -638,6 +627,17 @@
     "bestSeller": false
   },
   {
+    "id": "5201",
+    "name": "Tapate Para Banheiro Antideslizante de Microfibra Bolinha Branco",
+    "reference": "22695",
+    "description": "O Tapete para Banheiro Antideslizante de Microfibra Bolinha Branco é ideal para garantir conforto, segurança e higiene no banheiro. Produzido em microfibra macia e absorvente, oferece toque agradável e rápida secagem. Com base antiderrapante, evita escorregões, proporcionando segurança ao pisar. Seu design com bolinhas e acabamento branco combina com qualquer decoração, deixando o ambiente organizado e elegante.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/tapate-para-banheiro-antideslizante-de-microfibra-bolinha-branco-22695/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172555/Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco.png?v=639083170398400000",
+    "imageAlt": "Tapate-Para-Banheiro-Antideslizante-de-Microfibra-Bolinha-Branco",
+    "bestSeller": false
+  },
+  {
     "id": "5189",
     "name": "Cantoneira Mão Francesa Branca Para Trilho 40cm Kian",
     "reference": "20612",
@@ -745,17 +745,6 @@
     "link": "https://www.lojakian.com.br/ancinho-5-dentes-12--24056/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171786/Ancinho-5-Dentes-12-.png?v=638990880758600000",
     "imageAlt": "Ancinho-5-Dentes-12-",
-    "bestSeller": false
-  },
-  {
-    "id": "2525",
-    "name": "Lanterna Tática LED 6.000K Branca Fria + COB 6.000K Branca Fria Recarregável Kian",
-    "reference": "18648",
-    "description": "Equipamento portátil e compacto que emite luz concentrada e funciona com efeito de luz estroboscópia (luz pisca-alerta) e foco ajustável. Possibilita o carregamento em qualquer porta USB disponível, não sendo necessário se preocupar em comprar pilhas ou baterias novas.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lanterna-tatica-led-6-000k-branca-fria---cob-6-000k-branca-fria-recarregavel-kian-18648/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169993/Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian.png?v=638267537281600000",
-    "imageAlt": "Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian",
     "bestSeller": false
   },
   {
@@ -957,17 +946,6 @@
     "bestSeller": false
   },
   {
-    "id": "3914",
-    "name": "Chave Canhão 6mm",
-    "reference": "12214",
-    "description": "A chave canhão é a ferramenta ideal para apertar e desapertar porcas e parafusos sextavados, especialmente em locais profundos ou de difícil alcance. Seu tubo alongado permite acessar fixadores embutidos com facilidade, garantindo agilidade, precisão e excelente transmissão de torque. Haste fabricada em aço especial temperado com acabamento cromado de alta resistência e cabo anatômico em polipropileno, oferece durabilidade e desempenho superior em trabalhos profissionais.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/chave-canhao-6mm-12214/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171752/Chave-Canhao-6mm.png?v=638990004727370000",
-    "imageAlt": "Chave-Canhao-6mm",
-    "bestSeller": false
-  },
-  {
     "id": "3887",
     "name": "Jogo de Soquete CRV 3/8\" x 65mm c/ 5 Pçs",
     "reference": "14538",
@@ -976,6 +954,17 @@
     "link": "https://www.lojakian.com.br/jogo-de-soquete-crv-3-8--x-65mm-c--5-pcs-14538/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171739/Jogo-de-Soquete-CRV-3-8--x-65mm-c--5-Pcs.png?v=638989782801000000",
     "imageAlt": "Jogo-de-Soquete-CRV-3-8--x-65mm-c--5-Pcs",
+    "bestSeller": false
+  },
+  {
+    "id": "3867",
+    "name": "Jogo de Grampos Plásticos 3\" c/ 4 unidades",
+    "reference": "12389",
+    "description": "O Grampo de Plástico é ideal para organizar, prender e fixar cabos, fios e pequenos componentes em instalações elétricas, automotivas e domésticas. Produzido em plástico resistente, oferece excelente durabilidade, leveza e segurança no uso diário.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/jogo-de-grampos-plasticos-3--c--4-unidades-12389/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171734/Jogo-de-Grampos-Plasticos-3--c--4-unidades.png?v=638987430685000000",
+    "imageAlt": "Jogo-de-Grampos-Plasticos-3--c--4-unidades",
     "bestSeller": false
   },
   {
@@ -1009,6 +998,17 @@
     "link": "https://www.lojakian.com.br/mini-luminaria-led-usb-6-000k-branca-fria-touch-kian-24138/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/170594/Mini-Luminaria-LED-USB-6-000K-Branca-Fria-Touch-Kian.png?v=638539871586800000",
     "imageAlt": "Mini-Luminaria-LED-USB-6-000K-Branca-Fria-Touch-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "2525",
+    "name": "Lanterna Tática LED 6.000K Branca Fria + COB 6.000K Branca Fria Recarregável Kian",
+    "reference": "18648",
+    "description": "Equipamento portátil e compacto que emite luz concentrada e funciona com efeito de luz estroboscópia (luz pisca-alerta) e foco ajustável. Possibilita o carregamento em qualquer porta USB disponível, não sendo necessário se preocupar em comprar pilhas ou baterias novas.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/lanterna-tatica-led-6-000k-branca-fria---cob-6-000k-branca-fria-recarregavel-kian-18648/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169993/Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian.png?v=638267537281600000",
+    "imageAlt": "Lanterna-Tatica-LED-6-000K-Branca-Fria---COB-6-000K-Branca-Fria-Recarregavel-Kian",
     "bestSeller": false
   },
   {
@@ -1243,6 +1243,17 @@
     "bestSeller": false
   },
   {
+    "id": "3914",
+    "name": "Chave Canhão 6mm",
+    "reference": "12214",
+    "description": "A chave canhão é a ferramenta ideal para apertar e desapertar porcas e parafusos sextavados, especialmente em locais profundos ou de difícil alcance. Seu tubo alongado permite acessar fixadores embutidos com facilidade, garantindo agilidade, precisão e excelente transmissão de torque. Haste fabricada em aço especial temperado com acabamento cromado de alta resistência e cabo anatômico em polipropileno, oferece durabilidade e desempenho superior em trabalhos profissionais.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/chave-canhao-6mm-12214/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171752/Chave-Canhao-6mm.png?v=638990004727370000",
+    "imageAlt": "Chave-Canhao-6mm",
+    "bestSeller": false
+  },
+  {
     "id": "3898",
     "name": "CHAVE BIELA 14MM",
     "reference": "14619",
@@ -1251,17 +1262,6 @@
     "link": "https://www.lojakian.com.br/chave-biela-14mm-14619/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171744/Chave-Biela-14mm.png?v=638989992986530000",
     "imageAlt": "Chave-Biela-14mm",
-    "bestSeller": false
-  },
-  {
-    "id": "3867",
-    "name": "Jogo de Grampos Plásticos 3\" c/ 4 unidades",
-    "reference": "12389",
-    "description": "O Grampo de Plástico é ideal para organizar, prender e fixar cabos, fios e pequenos componentes em instalações elétricas, automotivas e domésticas. Produzido em plástico resistente, oferece excelente durabilidade, leveza e segurança no uso diário.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/jogo-de-grampos-plasticos-3--c--4-unidades-12389/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171734/Jogo-de-Grampos-Plasticos-3--c--4-unidades.png?v=638987430685000000",
-    "imageAlt": "Jogo-de-Grampos-Plasticos-3--c--4-unidades",
     "bestSeller": false
   },
   {
@@ -1460,17 +1460,6 @@
     "link": "https://www.lojakian.com.br/projetor-led-solar-sensor-50w-6-500k-branca-fria-bivolt-kian-27229/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171551/Projetor-LED-Solar-Sensor-50W-6-500K-Branca-Fria-Bivolt-Kian.png?v=638772915296030000",
     "imageAlt": "Projetor-LED-Solar-Sensor-50W-6-500K-Branca-Fria-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "685",
-    "name": "Lâmpada Incadescente Chupeta Vermelha 7W Base E14 220V Kian - CX/25",
-    "reference": "6101",
-    "description": "Caixa com 25 unidades.<br>Iluminação versátil para decoração de festas e eventos. Disponíveis em diversas cores, traz personalidade e muita qualidade para a iluminação do ambiente.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lampada-incadescente-chupeta-vermelha-7w-base-e14-220v-kian---cx-25-6101/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167802/Lampada-Incadescente-Chupeta-Vermelha-7W-Base-E14-220V-Kian---CX-25.png?v=638260869046100000",
-    "imageAlt": "Lampada-Incadescente-Chupeta-Vermelha-7W-Base-E14-220V-Kian---CX-25",
     "bestSeller": false
   },
   {
@@ -2497,6 +2486,17 @@
     "bestSeller": false
   },
   {
+    "id": "1309",
+    "name": "Arandela LED Solar Branca 1,5W 6.000K Branca Fria Kian",
+    "reference": "15503",
+    "description": "A Arandela Solar Kian é 100% movida a energia solar, possui detector de movimento e acende automaticamente ao anoitecer. Possui bateria interna e substituível. Instalação sem a necessidade de fios ou acessórios extras. Possui autonomia de até 5 noites. Acenda suas Possibilidades com o SOL.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/arandela-led-solar-branca-1-5w-6-000k-branca-fria-kian-15503/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169283/Arandela-LED-Solar-Branca-1-5W-6-000K-Branca-Fria-Kian.jpg?v=638260954783430000",
+    "imageAlt": "Arandela-LED-Solar-Branca-1-5W-6-000K-Branca-Fria-Kian",
+    "bestSeller": false
+  },
+  {
     "id": "1268",
     "name": "Emenda 90° P/Trilho Branco Kian",
     "reference": "14669",
@@ -2992,6 +2992,17 @@
     "bestSeller": false
   },
   {
+    "id": "564",
+    "name": "Lâmpada Incandescente Vela Clara 25W Base E27 220V Kian - CX/10",
+    "reference": "4731",
+    "description": "Caixa com 10 unidades.<br>Com design clássico no formato Vela, a lâmpada é perfeita para dar um toque especial e elegante na decoração de ambientes residenciais e comerciais que prezam por sofisticação e atenção aos detalhes. Indicada para serem usadas em lustres e pendentes trazem um ar retrô para o ambiente.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/lampada-incandescente-vela-clara-25w-base-e27-220v-kian---cx-10-4731/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167583/Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10.png?v=638260852555400000",
+    "imageAlt": "Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10",
+    "bestSeller": false
+  },
+  {
     "id": "556",
     "name": "Lâmpada Incandescente Vela Leitosa 40W Base E27 220V Kian - CX/10",
     "reference": "4727",
@@ -3077,6 +3088,17 @@
     "link": "https://www.lojakian.com.br/lampada-halogena-par20-50w-luz-verde-127v-kian-4621/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167476/Lampada-Halogena-PAR20-50W-Luz-Verde-127V-Kian.jpg?v=638260843073330000",
     "imageAlt": "Lampada-Halogena-PAR20-50W-Luz-Verde-127V-Kian",
+    "bestSeller": false
+  },
+  {
+    "id": "685",
+    "name": "Lâmpada Incadescente Chupeta Vermelha 7W Base E14 220V Kian - CX/25",
+    "reference": "6101",
+    "description": "Caixa com 25 unidades.<br>Iluminação versátil para decoração de festas e eventos. Disponíveis em diversas cores, traz personalidade e muita qualidade para a iluminação do ambiente.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/lampada-incadescente-chupeta-vermelha-7w-base-e14-220v-kian---cx-25-6101/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167802/Lampada-Incadescente-Chupeta-Vermelha-7W-Base-E14-220V-Kian---CX-25.png?v=638260869046100000",
+    "imageAlt": "Lampada-Incadescente-Chupeta-Vermelha-7W-Base-E14-220V-Kian---CX-25",
     "bestSeller": false
   },
   {
@@ -3168,17 +3190,6 @@
     "bestSeller": false
   },
   {
-    "id": "1309",
-    "name": "Arandela LED Solar Branca 1,5W 6.000K Branca Fria Kian",
-    "reference": "15503",
-    "description": "A Arandela Solar Kian é 100% movida a energia solar, possui detector de movimento e acende automaticamente ao anoitecer. Possui bateria interna e substituível. Instalação sem a necessidade de fios ou acessórios extras. Possui autonomia de até 5 noites. Acenda suas Possibilidades com o SOL.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/arandela-led-solar-branca-1-5w-6-000k-branca-fria-kian-15503/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/169283/Arandela-LED-Solar-Branca-1-5W-6-000K-Branca-Fria-Kian.jpg?v=638260954783430000",
-    "imageAlt": "Arandela-LED-Solar-Branca-1-5W-6-000K-Branca-Fria-Kian",
-    "bestSeller": false
-  },
-  {
     "id": "728",
     "name": "Lâmpada Halógena AR111 8º Base G-53 50W 12V Kian - CX/10",
     "reference": "7727",
@@ -3220,17 +3231,6 @@
     "link": "https://www.lojakian.com.br/lampada-halogena-par38-100w-luz-amarela-220v-kian-4750/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167615/Lampada-Halogena-PAR38-100W-Luz-Amarela-220V-Kian.jpg?v=638260854922900000",
     "imageAlt": "Lampada-Halogena-PAR38-100W-Luz-Amarela-220V-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "564",
-    "name": "Lâmpada Incandescente Vela Clara 25W Base E27 220V Kian - CX/10",
-    "reference": "4731",
-    "description": "Caixa com 10 unidades.<br>Com design clássico no formato Vela, a lâmpada é perfeita para dar um toque especial e elegante na decoração de ambientes residenciais e comerciais que prezam por sofisticação e atenção aos detalhes. Indicada para serem usadas em lustres e pendentes trazem um ar retrô para o ambiente.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lampada-incandescente-vela-clara-25w-base-e27-220v-kian---cx-10-4731/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/167583/Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10.png?v=638260852555400000",
-    "imageAlt": "Lampada-Incandescente-Vela-Clara-25W-Base-E27-220V-Kian---CX-10",
     "bestSeller": false
   },
   {
