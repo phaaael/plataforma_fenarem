@@ -44,17 +44,6 @@
     "bestSeller": true
   },
   {
-    "id": "5286",
-    "name": "Rolo Adesivo Tira Pelos 20 Folhas",
-    "reference": "22958",
-    "description": "O rolo tira pelos é ideal para remover pelos, fiapos, poeira e pequenas partículas de roupas, estofados e tecidos em geral.<br><br>Possui folhas adesivas de fácil destaque, garantindo praticidade no uso e reposição rápida durante a limpeza. Compacto e leve, pode ser utilizado em casa, no trabalho ou levado na bolsa para emergências.<br><br>Indicado para roupas, sofás, bancos de carro e superfícies têxteis.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/rolo-adesivo-tira-pelos-20-folhas-22958/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172564/Rolo-Adesivo-Tira-Pelos-20-Folhas.png?v=639083181724670000",
-    "imageAlt": "Rolo-Adesivo-Tira-Pelos-20-Folhas",
-    "bestSeller": true
-  },
-  {
     "id": "4787",
     "name": "Luminária Led Painel BKL Redonda Sobrepor Branca 12W 6.000K Branca Fria Bivolt Kian",
     "reference": "24636",
@@ -220,6 +209,17 @@
     "bestSeller": true
   },
   {
+    "id": "5286",
+    "name": "Rolo Adesivo Tira Pelos 20 Folhas",
+    "reference": "22958",
+    "description": "O rolo tira pelos é ideal para remover pelos, fiapos, poeira e pequenas partículas de roupas, estofados e tecidos em geral.<br><br>Possui folhas adesivas de fácil destaque, garantindo praticidade no uso e reposição rápida durante a limpeza. Compacto e leve, pode ser utilizado em casa, no trabalho ou levado na bolsa para emergências.<br><br>Indicado para roupas, sofás, bancos de carro e superfícies têxteis.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/rolo-adesivo-tira-pelos-20-folhas-22958/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172564/Rolo-Adesivo-Tira-Pelos-20-Folhas.png?v=639083181724670000",
+    "imageAlt": "Rolo-Adesivo-Tira-Pelos-20-Folhas",
+    "bestSeller": true
+  },
+  {
     "id": "5156",
     "name": "Pregador de Plástico Pack com 12 unidades",
     "reference": "14947",
@@ -262,28 +262,6 @@
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172169/Engate-Rapido-Com-Bloqueador-De-Fluxo-1-2-.png?v=639057253688700000",
     "imageAlt": "Engate-Rapido-Com-Bloqueador-De-Fluxo-1-2-",
     "bestSeller": true
-  },
-  {
-    "id": "4409",
-    "name": "Pano Microfibra Toque Suave 35X35cm",
-    "reference": "14950",
-    "description": "O Pano Microfibra Toque Suave 35x35cm foi desenvolvido para garantir limpeza eficiente com máximo cuidado, sendo perfeito para superfícies sensíveis.<br>Sua microfibra de alta qualidade possui toque extremamente macio, removendo poeira e sujeiras sem riscar, sem soltar fiapos e sem danificar os materiais.<br><br><br>Indicado para limpeza de vidros, telas, móveis, eletrodomésticos, inox, pintura automotiva e superfícies delicadas, oferecendo excelente absorção e acabamento impecável.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pano-microfibra-toque-suave-35x35cm-14950/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172019/Pano-Microfibra-Toque-Suave-35X35cm.png?v=639035667251430000",
-    "imageAlt": "Pano-Microfibra-Toque-Suave-35X35cm",
-    "bestSeller": false
-  },
-  {
-    "id": "4405",
-    "name": "Pano de Microfibra Confort Plus 35x35cm",
-    "reference": "14953",
-    "description": "O Pano de Microfibra Confort Plus 35x35cm é a escolha ideal para quem busca limpeza eficiente com toque macio e alto desempenho.<br> Desenvolvido com microfibra de qualidade superior, ele garante excelente absorção, remoção de sujeiras e acabamento impecável, sem riscar e sem soltar fiapos.<br><br><br>Indicado para uso doméstico e profissional, é perfeito para limpar móveis, eletrodomésticos, vidros, espelhos, inox, bancadas e superfícies delicadas, proporcionando praticidade e conforto durante o uso.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pano-de-microfibra-confort-plus-35x35cm-14953/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172013/Pano-de-Microfibra-Confort-Plus-35x35cm.png?v=639035661628370000",
-    "imageAlt": "Pano-de-Microfibra-Confort-Plus-35x35cm",
-    "bestSeller": false
   },
   {
     "id": "4370",
@@ -437,6 +415,28 @@
     "link": "https://www.lojakian.com.br/corredica-telescopica-30mm-250mm-10--zincada-c--2-und-14652/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172177/CORREDICA-TELESCOPICA-30MM-250MM-10--ZINCADA-C--2-UND.png?v=639057405098800000",
     "imageAlt": "CORREDICA-TELESCOPICA-30MM-250MM-10--ZINCADA-C--2-UND",
+    "bestSeller": false
+  },
+  {
+    "id": "4409",
+    "name": "Pano Microfibra Toque Suave 35X35cm",
+    "reference": "14950",
+    "description": "O Pano Microfibra Toque Suave 35x35cm foi desenvolvido para garantir limpeza eficiente com máximo cuidado, sendo perfeito para superfícies sensíveis.<br>Sua microfibra de alta qualidade possui toque extremamente macio, removendo poeira e sujeiras sem riscar, sem soltar fiapos e sem danificar os materiais.<br><br><br>Indicado para limpeza de vidros, telas, móveis, eletrodomésticos, inox, pintura automotiva e superfícies delicadas, oferecendo excelente absorção e acabamento impecável.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pano-microfibra-toque-suave-35x35cm-14950/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172019/Pano-Microfibra-Toque-Suave-35X35cm.png?v=639035667251430000",
+    "imageAlt": "Pano-Microfibra-Toque-Suave-35X35cm",
+    "bestSeller": false
+  },
+  {
+    "id": "4405",
+    "name": "Pano de Microfibra Confort Plus 35x35cm",
+    "reference": "14953",
+    "description": "O Pano de Microfibra Confort Plus 35x35cm é a escolha ideal para quem busca limpeza eficiente com toque macio e alto desempenho.<br> Desenvolvido com microfibra de qualidade superior, ele garante excelente absorção, remoção de sujeiras e acabamento impecável, sem riscar e sem soltar fiapos.<br><br><br>Indicado para uso doméstico e profissional, é perfeito para limpar móveis, eletrodomésticos, vidros, espelhos, inox, bancadas e superfícies delicadas, proporcionando praticidade e conforto durante o uso.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pano-de-microfibra-confort-plus-35x35cm-14953/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172013/Pano-de-Microfibra-Confort-Plus-35x35cm.png?v=639035661628370000",
+    "imageAlt": "Pano-de-Microfibra-Confort-Plus-35x35cm",
     "bestSeller": false
   },
   {
@@ -770,6 +770,28 @@
     "bestSeller": false
   },
   {
+    "id": "4765",
+    "name": "Serra Copo Diamantada 25mm",
+    "reference": "14568",
+    "description": "A serra copo diamantada 25 mm é ideal para perfurações precisas em porcelanato, cerâmica, mármore, granito e outros materiais duros. Possui revestimento diamantado que garante maior durabilidade, corte limpo e eficiência, sendo indicada para uso profissional ou doméstico.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/serra-copo-diamantada-25mm-14568/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172362/Serra-Copo-Diamantada-25mm.png?v=639071867731530000",
+    "imageAlt": "Serra-Copo-Diamantada-25mm",
+    "bestSeller": false
+  },
+  {
+    "id": "4628",
+    "name": "Alicate Multiuso Para Eletricista 9\" 229mm",
+    "reference": "12140",
+    "description": "O alicate multiuso para eletricista 9\" (229 mm) é ideal para cortes, aperto e manuseio de fios e cabos. Resistente e funcional, oferece praticidade e segurança para trabalhos elétricos, sendo indicado para uso profissional ou doméstico.",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/alicate-multiuso-para-eletricista-9--229mm-12140/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172233/Alicate-Multiuso-Para-Eletricista-9--229mm.png?v=639059797605330000",
+    "imageAlt": "Alicate-Multiuso-Para-Eletricista-9--229mm",
+    "bestSeller": false
+  },
+  {
     "id": "4561",
     "name": "Arandela Led Solar 4W Preto 6.500K Branca Fria IP65 Kian",
     "reference": "14671",
@@ -924,6 +946,17 @@
     "bestSeller": false
   },
   {
+    "id": "3053",
+    "name": "Lâmpada LED Globe 20W 4.000K Branca Neutra Bivolt E27 Kian Cx/10",
+    "reference": "24350",
+    "description": "Design com dimensões reduzidas para acompanhar as inovações do mercado. Produto certificado pelo Inmetro, traz alta potência e fluxo luminoso de até 4.000lm para aplicações em ambientes comerciais e industriais, como em galpões, lojas e ginásios.<br><br>",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/lampada-led-globe-20w-4-000k-branca-neutra-bivolt-e27-kian-24350/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171119/Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10.png?v=638634856146930000",
+    "imageAlt": "Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10",
+    "bestSeller": false
+  },
+  {
     "id": "2883",
     "name": "Mini Luminária LED USB 6.000K Branca Fria Touch Kian",
     "reference": "24138",
@@ -1001,17 +1034,6 @@
     "bestSeller": false
   },
   {
-    "id": "4765",
-    "name": "Serra Copo Diamantada 25mm",
-    "reference": "14568",
-    "description": "A serra copo diamantada 25 mm é ideal para perfurações precisas em porcelanato, cerâmica, mármore, granito e outros materiais duros. Possui revestimento diamantado que garante maior durabilidade, corte limpo e eficiência, sendo indicada para uso profissional ou doméstico.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/serra-copo-diamantada-25mm-14568/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172362/Serra-Copo-Diamantada-25mm.png?v=639071867731530000",
-    "imageAlt": "Serra-Copo-Diamantada-25mm",
-    "bestSeller": false
-  },
-  {
     "id": "4764",
     "name": "Adaptador SDS Plus Para Mandril 1/2\"",
     "reference": "14532",
@@ -1045,17 +1067,6 @@
     "bestSeller": false
   },
   {
-    "id": "4628",
-    "name": "Alicate Multiuso Para Eletricista 9\" 229mm",
-    "reference": "12140",
-    "description": "O alicate multiuso para eletricista 9\" (229 mm) é ideal para cortes, aperto e manuseio de fios e cabos. Resistente e funcional, oferece praticidade e segurança para trabalhos elétricos, sendo indicado para uso profissional ou doméstico.",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/alicate-multiuso-para-eletricista-9--229mm-12140/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/172233/Alicate-Multiuso-Para-Eletricista-9--229mm.png?v=639059797605330000",
-    "imageAlt": "Alicate-Multiuso-Para-Eletricista-9--229mm",
-    "bestSeller": false
-  },
-  {
     "id": "4508",
     "name": "Jogo De Serra Copo 2\" Com 7 Peças",
     "reference": "12413",
@@ -1086,39 +1097,6 @@
     "link": "https://www.lojakian.com.br/suporte-de-tv-14--a-42--14931/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171880/Suporte-de-Tv-14--a-42-.png?v=638996008364600000",
     "imageAlt": "Suporte-de-Tv-14--a-42-",
-    "bestSeller": false
-  },
-  {
-    "id": "4163",
-    "name": "Pincel Nº 24 Com 12 Peças",
-    "reference": "14129",
-    "description": "O Pincel nº 24 com cabo de madeira e cerdas naturais é ideal para quem busca precisão, cobertura uniforme e excelente acabamento em pinturas. Suas cerdas naturais garantem maior absorção e liberação equilibrada da tinta, proporcionando aplicação mais suave e profissional em paredes, superfícies de madeira, artesanato e retoques.<br>O cabo de madeira anatômico oferece firmeza e conforto durante o uso, tornando o pincel perfeito tanto para trabalhos domésticos quanto para aplicações profissionais. Resistente e durável, é compatível com tintas látex, PVA, esmalte, óleo e variadas superfícies.<br>",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pincel-n--24-com-12-pecas-14129/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171862/Pincel-N--24-Com-12-Pecas.png?v=638995846685370000",
-    "imageAlt": "Pincel-N--24-Com-12-Pecas",
-    "bestSeller": false
-  },
-  {
-    "id": "4121",
-    "name": "Pincel Nº 22 Com 12 Peças",
-    "reference": "14128",
-    "description": "O Pincel Nº 22 com cabo de madeira e cerdas naturais oferece alto desempenho, excelente absorção de tinta e acabamento uniforme, sendo ideal para superfícies amplas. Suas cerdas naturais garantem aplicação suave, melhor rendimento e maior precisão, evitando marcas e proporcionando resultado realmente profissional.<br>O cabo de madeira é ergonômico, resistente e confortável, permitindo maior controle durante o uso, mesmo em pinturas prolongadas. Perfeito para trabalhos residenciais, artesanais, pintura de paredes, madeiras, portas, grades e superfícies metálicas.<br>Uma ferramenta durável e eficiente para quem busca qualidade superior em qualquer projeto de pintura.<br>",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pincel-n-22-com-12-pcs-rayco-14128/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171861/PINCEL-N-22-COM-12-PCS-RAYCO.png?v=638993512787570000",
-    "imageAlt": "PINCEL-N-22-COM-12-PCS-RAYCO",
-    "bestSeller": false
-  },
-  {
-    "id": "4119",
-    "name": "Pincel Nº 20 Com 12 Peças",
-    "reference": "14127",
-    "description": "O Pincel Nº 20 com cabo de madeira e cerdas naturais oferece o equilíbrio ideal entre precisão e alta cobertura, garantindo aplicação suave e acabamento profissional. Suas cerdas naturais possuem excelente capacidade de retenção de tinta, proporcionando melhor rendimento e distribuição uniforme, sem marcas.<br>O cabo de madeira anatômico garante firmeza, conforto e durabilidade, permitindo uso contínuo em diferentes tipos de projeto. Perfeito para pinturas residenciais, artesanais, superfícies de madeira, metal, paredes e acabamentos em geral.<br>",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/pincel-n--20-com-12-pecas-14127/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171860/Pincel-N--20-Com-12-Pecas.png?v=638993512564800000",
-    "imageAlt": "Pincel-N--20-Com-12-Pecas",
     "bestSeller": false
   },
   {
@@ -1240,17 +1218,6 @@
     "link": "https://www.lojakian.com.br/luminaria-led-painel-recuado-quadrada-embutir-24w-3-000k-branca-quente-bivolt-kian-27390/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171582/Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-3-000K-Branca-Quente-Bivolt-Kian.png?v=638773958930130000",
     "imageAlt": "Luminaria-Led-Painel-Recuado-Quadrada-Embutir-24W-3-000K-Branca-Quente-Bivolt-Kian",
-    "bestSeller": false
-  },
-  {
-    "id": "3053",
-    "name": "Lâmpada LED Globe 20W 4.000K Branca Neutra Bivolt E27 Kian Cx/10",
-    "reference": "24350",
-    "description": "Design com dimensões reduzidas para acompanhar as inovações do mercado. Produto certificado pelo Inmetro, traz alta potência e fluxo luminoso de até 4.000lm para aplicações em ambientes comerciais e industriais, como em galpões, lojas e ginásios.<br><br>",
-    "category": "Últimas Oportunidades - Até 50%OFF",
-    "link": "https://www.lojakian.com.br/lampada-led-globe-20w-4-000k-branca-neutra-bivolt-e27-kian-24350/p",
-    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171119/Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10.png?v=638634856146930000",
-    "imageAlt": "Lampada-LED-Globe-20W-4-000K-Branca-Neutra-Bivolt-E27-Kian-Cx-10",
     "bestSeller": false
   },
   {
@@ -1639,6 +1606,17 @@
     "bestSeller": false
   },
   {
+    "id": "4163",
+    "name": "Pincel Nº 24 Com 12 Peças",
+    "reference": "14129",
+    "description": "O Pincel nº 24 com cabo de madeira e cerdas naturais é ideal para quem busca precisão, cobertura uniforme e excelente acabamento em pinturas. Suas cerdas naturais garantem maior absorção e liberação equilibrada da tinta, proporcionando aplicação mais suave e profissional em paredes, superfícies de madeira, artesanato e retoques.<br>O cabo de madeira anatômico oferece firmeza e conforto durante o uso, tornando o pincel perfeito tanto para trabalhos domésticos quanto para aplicações profissionais. Resistente e durável, é compatível com tintas látex, PVA, esmalte, óleo e variadas superfícies.<br>",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pincel-n--24-com-12-pecas-14129/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171862/Pincel-N--24-Com-12-Pecas.png?v=638995846685370000",
+    "imageAlt": "Pincel-N--24-Com-12-Pecas",
+    "bestSeller": false
+  },
+  {
     "id": "4145",
     "name": "Chaveiro Multifunção 11 em 1",
     "reference": "24110",
@@ -1647,6 +1625,28 @@
     "link": "https://www.lojakian.com.br/chaveiro-multifuncao-11-em-1-24110/p",
     "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171850/Chaveiro-Multifuncao-11-em-1.png?v=638993452670070000",
     "imageAlt": "Chaveiro-Multifuncao-11-em-1",
+    "bestSeller": false
+  },
+  {
+    "id": "4121",
+    "name": "Pincel Nº 22 Com 12 Peças",
+    "reference": "14128",
+    "description": "O Pincel Nº 22 com cabo de madeira e cerdas naturais oferece alto desempenho, excelente absorção de tinta e acabamento uniforme, sendo ideal para superfícies amplas. Suas cerdas naturais garantem aplicação suave, melhor rendimento e maior precisão, evitando marcas e proporcionando resultado realmente profissional.<br>O cabo de madeira é ergonômico, resistente e confortável, permitindo maior controle durante o uso, mesmo em pinturas prolongadas. Perfeito para trabalhos residenciais, artesanais, pintura de paredes, madeiras, portas, grades e superfícies metálicas.<br>Uma ferramenta durável e eficiente para quem busca qualidade superior em qualquer projeto de pintura.<br>",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pincel-n-22-com-12-pcs-rayco-14128/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171861/PINCEL-N-22-COM-12-PCS-RAYCO.png?v=638993512787570000",
+    "imageAlt": "PINCEL-N-22-COM-12-PCS-RAYCO",
+    "bestSeller": false
+  },
+  {
+    "id": "4119",
+    "name": "Pincel Nº 20 Com 12 Peças",
+    "reference": "14127",
+    "description": "O Pincel Nº 20 com cabo de madeira e cerdas naturais oferece o equilíbrio ideal entre precisão e alta cobertura, garantindo aplicação suave e acabamento profissional. Suas cerdas naturais possuem excelente capacidade de retenção de tinta, proporcionando melhor rendimento e distribuição uniforme, sem marcas.<br>O cabo de madeira anatômico garante firmeza, conforto e durabilidade, permitindo uso contínuo em diferentes tipos de projeto. Perfeito para pinturas residenciais, artesanais, superfícies de madeira, metal, paredes e acabamentos em geral.<br>",
+    "category": "Últimas Oportunidades - Até 50%OFF",
+    "link": "https://www.lojakian.com.br/pincel-n--20-com-12-pecas-14127/p",
+    "imageUrl": "https://tb2958.vteximg.com.br/arquivos/ids/171860/Pincel-N--20-Com-12-Pecas.png?v=638993512564800000",
+    "imageAlt": "Pincel-N--20-Com-12-Pecas",
     "bestSeller": false
   },
   {
